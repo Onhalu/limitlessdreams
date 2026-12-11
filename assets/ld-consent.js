@@ -46,10 +46,12 @@
 
   var currentLang = pageLang();
 
-  /* Google Consent Mode v2 defaults. No Google tag is loaded.
-     A future GA tag must be inserted after this script so these
-     defaults exist before the tag runs. analytics_storage flips to
-     granted only after the analytics category is accepted. */
+  /* Google Consent Mode v2 defaults. These run before gtag.js.
+     analytics_storage stays denied until the analytics category is
+     accepted. The GA4 tag is injected only after that grant. */
+  var GA_MEASUREMENT_ID = 'G-NK025E7QPG';
+  var gaConfigured = false;
+
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   window.gtag('consent', 'default', {
@@ -65,6 +67,33 @@
   window.gtag('set', 'ads_data_redaction', true);
   window.gtag('set', 'url_passthrough', true);
 
+  function findGoogleAnalyticsScript() {
+    var marked = document.querySelector('script[data-ld-gtag="' + GA_MEASUREMENT_ID + '"]');
+    if (marked) return marked;
+    var scripts = document.getElementsByTagName('script');
+    var needle = 'googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+    for (var i = 0; i < scripts.length; i++) {
+      var src = scripts[i].getAttribute('src') || '';
+      if (src.indexOf(needle) !== -1) return scripts[i];
+    }
+    return null;
+  }
+
+  function loadGoogleAnalytics() {
+    if (!findGoogleAnalyticsScript()) {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+      script.setAttribute('data-ld-gtag', GA_MEASUREMENT_ID);
+      (document.head || document.documentElement).appendChild(script);
+    }
+    if (!gaConfigured) {
+      window.gtag('js', new Date());
+      window.gtag('config', GA_MEASUREMENT_ID);
+      gaConfigured = true;
+    }
+  }
+
   function syncConsentMode() {
     var analytics = !!(window.CookieConsent && CookieConsent.acceptedCategory('analytics'));
     window.gtag('consent', 'update', {
@@ -76,8 +105,7 @@
       personalization_storage: 'denied',
       security_storage: 'granted'
     });
-    /* Empty on purpose: GA is not installed. When a measurement ID
-       exists, load gtag.js here only if analytics is granted. */
+    if (analytics) loadGoogleAnalytics();
   }
 
   function applyMediaCopy(lang) {
@@ -211,18 +239,49 @@
     ]
   };
 
+  var analyticsRows = {
+    cs: [
+      {
+        name: '_ga',
+        domain: 'limitlessdreams.cz',
+        description: 'Rozliší prohlížeč pro Google Analytics 4 (Google Ireland Limited / Google LLC). Uloží se jen po souhlasu s analytikou.',
+        expiration: '2 roky'
+      },
+      {
+        name: '_ga_*',
+        domain: 'limitlessdreams.cz',
+        description: 'Uchová stav návštěvy pro Google Analytics 4. Uloží se jen po souhlasu s analytikou.',
+        expiration: '2 roky'
+      }
+    ],
+    en: [
+      {
+        name: '_ga',
+        domain: 'limitlessdreams.cz',
+        description: 'Distinguishes browsers for Google Analytics 4 (Google Ireland Limited / Google LLC). Stored only after analytics consent.',
+        expiration: '2 years'
+      },
+      {
+        name: '_ga_*',
+        domain: 'limitlessdreams.cz',
+        description: 'Stores the visit state for Google Analytics 4. Stored only after analytics consent.',
+        expiration: '2 years'
+      }
+    ]
+  };
+
   function translation(lang) {
     var cs = lang !== 'en';
     return {
       consentModal: cs ? {
         title: 'Souhlas s cookies',
-        description: 'Aby web a objednávky fungovaly, používáme nezbytné cookies (formuláře FAPI a technickou cookie hostingu _nss). Videa a náhled e-booku z YouTube a Heyzine spustíme jen se souhlasem. Analytiku zatím nepoužíváme a je vypnutá. <a class="cc__link" href="/cookies/">Více o cookies</a>',
+        description: 'Aby web a objednávky fungovaly, používáme nezbytné cookies (formuláře FAPI a technickou cookie hostingu _nss). Videa a náhled e-booku z YouTube a Heyzine spustíme jen se souhlasem. Google Analytics 4 (Google Ireland Limited / Google LLC) se načte jen po souhlasu s analytikou. <a class="cc__link" href="/cookies/">Více o cookies</a>',
         acceptAllBtn: 'Přijmout vše',
         acceptNecessaryBtn: 'Odmítnout vše',
         showPreferencesBtn: 'Nastavení'
       } : {
         title: 'Cookie consent',
-        description: 'We use necessary cookies so the site and orders work (FAPI order forms and the _nss hosting cookie). YouTube and Heyzine embeds load only with your consent. Analytics is unused and stays off. <a class="cc__link" href="/cookies/">Cookie details</a>',
+        description: 'We use necessary cookies so the site and orders work (FAPI order forms and the _nss hosting cookie). YouTube and Heyzine embeds load only with your consent. Google Analytics 4 (Google Ireland Limited / Google LLC) loads only after you allow analytics. <a class="cc__link" href="/cookies/">Cookie details</a>',
         acceptAllBtn: 'Accept all',
         acceptNecessaryBtn: 'Reject all',
         showPreferencesBtn: 'Settings'
@@ -252,8 +311,9 @@
           },
           {
             title: 'Analytika',
-            description: 'Prázdná kategorie, ve výchozím stavu vypnutá. Je připravená pro Google Analytics v Consent Mode v2 (analytics_storage). Měřicí kód na webu není a zapnutí teď nic neodesílá.',
-            linkedCategory: 'analytics'
+            description: 'Google Analytics 4 (Google Ireland Limited / Google LLC). Ve výchozím stavu vypnutá. Měřicí kód se načte až po souhlasu a do té doby zůstává analytics_storage odmítnutý (Consent Mode v2). Po souhlasu se mohou uložit cookies _ga a _ga_*.',
+            linkedCategory: 'analytics',
+            cookieTable: cookieTable('cs', analyticsRows.cs)
           }
         ]
       } : {
@@ -281,8 +341,9 @@
           },
           {
             title: 'Analytics',
-            description: 'Empty category, off by default. Reserved for Google Analytics with Consent Mode v2 (analytics_storage). No measurement tag is installed, so turning this on does not send anything yet.',
-            linkedCategory: 'analytics'
+            description: 'Google Analytics 4 (Google Ireland Limited / Google LLC). Off by default. The measurement tag loads only after consent, and until then analytics_storage stays denied (Consent Mode v2). After you allow it, _ga and _ga_* cookies may be stored.',
+            linkedCategory: 'analytics',
+            cookieTable: cookieTable('en', analyticsRows.en)
           }
         ]
       }
@@ -339,7 +400,7 @@
           ]
         },
         services: {
-          ga: { label: 'Google Analytics' }
+          ga: { label: 'Google Analytics 4' }
         }
       }
     },
