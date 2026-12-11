@@ -133,9 +133,35 @@
     <section class="border-y border-sand-200 bg-white py-16 md:py-20" aria-labelledby="analytics-title">
       <div class="max-w-6xl mx-auto px-6">
         <h2 id="analytics-title" class="mb-3 text-3xl font-bold tracking-tight">Analytika</h2>
-        <p class="max-w-3xl leading-relaxed text-sand-500">
-          Analytické cookies teď nepoužíváme. Kategorie je ve výchozím stavu vypnutá a je připravená pro pozdější Google Analytics v režimu Consent Mode v2. Měřicí kód na webu není, takže ani zapnutí kategorie dnes nic neodesílá. Až měření přidáme, signál <span class="font-semibold text-[#35483C]">analytics_storage</span> zůstane odmítnutý, dokud analytiku sami nepovolíte.
+        <p class="mb-8 max-w-3xl leading-relaxed text-sand-500">
+          Návštěvnost měříme službou Google Analytics 4 (Google Ireland Limited a Google LLC). Kategorie je ve výchozím stavu vypnutá. Měřicí kód se načte až ve chvíli, kdy analytiku povolíte. Do té doby zůstává signál <span class="font-semibold text-[#35483C]">analytics_storage</span> odmítnutý (Consent Mode v2) a na Google se nic neodesílá. Když souhlas odvoláte, měření se zastaví.
         </p>
+        <div class="overflow-hidden rounded-3xl border border-sand-200 bg-sand-50">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-white text-[#35483C]">
+              <tr>
+                <th class="px-4 py-3 font-semibold sm:px-6" scope="col">Název</th>
+                <th class="px-4 py-3 font-semibold sm:px-6" scope="col">Kdo ji nastavuje</th>
+                <th class="hidden px-4 py-3 font-semibold md:table-cell sm:px-6" scope="col">Platnost</th>
+                <th class="px-4 py-3 font-semibold sm:px-6" scope="col">Účel</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-sand-200 text-sand-500">
+              <tr>
+                <td class="px-4 py-4 font-semibold text-[#35483C] sm:px-6">_ga</td>
+                <td class="px-4 py-4 sm:px-6">Google Analytics 4</td>
+                <td class="hidden px-4 py-4 md:table-cell sm:px-6">2 roky</td>
+                <td class="px-4 py-4 sm:px-6">Rozliší prohlížeč, aby šlo spočítat návštěvy. Vznikne jen po souhlasu s analytikou.</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-4 font-semibold text-[#35483C] sm:px-6">_ga_*</td>
+                <td class="px-4 py-4 sm:px-6">Google Analytics 4</td>
+                <td class="hidden px-4 py-4 md:table-cell sm:px-6">2 roky</td>
+                <td class="px-4 py-4 sm:px-6">Uloží stav návštěvy pro měření Google Analytics 4. Vznikne jen po souhlasu s analytikou.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -172,7 +198,7 @@
   </footer>
 
   <script src="/assets/cookieconsent.umd.js?v=consent1"></script>
-  <script src="/assets/ld-consent.js?v=consent1"></script>
+  <script src="/assets/ld-consent.js?v=consent2"></script>
   <script src="/assets/ld-header.js?v=20261008"></script>
 </body>
 </html>
