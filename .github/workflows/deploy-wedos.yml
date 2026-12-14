@@ -37,6 +37,12 @@ jobs:
           FTP_PASSWORD: ${{ secrets.WEDOS_FTP_PASSWORD }}
         run: |
           set -euo pipefail
+          # Both files live at the repo root. The find below uploads every file
+          # that is not explicitly excluded; these names are not in that list.
+          test -f robots.txt
+          test -f sitemap.xml
+          grep -qx 'Sitemap: https://www.limitlessdreams.cz/sitemap.xml' robots.txt
+          python3 -c 'import xml.etree.ElementTree as ET; ET.parse("sitemap.xml")'
           mapfile -t FILES < <(find . -type f             ! -path './.git/*'             ! -path './.github/*'             ! -name 'preview-*.png'             ! -name 'moodboard*.png'             ! -name 'test-*.png'             ! -name 'localtunnel*.tgz'             ! -name 'CNAME'             ! -name '.DS_Store'             ! -name '.last-wedos-deploy-sha'             | sed 's|^\./||' | sort)
           echo "Uploading ${#FILES[@]} files to host(len=${#FTP_HOST})"
           ok=0
