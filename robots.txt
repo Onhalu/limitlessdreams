@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /advent26test/
+
+Sitemap: https://www.limitlessdreams.cz/sitemap.xml
