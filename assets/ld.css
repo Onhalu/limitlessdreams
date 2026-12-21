@@ -135,11 +135,13 @@ body.menu-open { overflow: hidden; }
    so every project card matches that card's height. */
 #projekty .project-logo-frame {
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: min(100%, 272px);
   max-width: 100%;
   aspect-ratio: 960 / 557;
-  margin-inline: auto;
-  margin-bottom: 1rem;
+  margin: 0 auto 1rem;
 }
 @media (min-width: 768px) {
   #projekty .project-logo-frame {
@@ -151,16 +153,19 @@ body.menu-open { overflow: hidden; }
   inset: 0;
   width: 100%;
   height: 100%;
+  margin: 0 auto;
   object-fit: contain;
   object-position: center;
 }
-/* Locardo's official mark is nearly square with transparent padding.
-   Scale it in the shared frame so the compass card and LOCARDO wordmark
-   match the visual weight of the other project logos. */
+/* Locardo mark is portrait after the transparent margins were evened out.
+   Keep it centered in the shared frame and large enough to match siblings. */
 #projekty .project-logo-frame img[src="/logo-locardo.png"] {
-  inset: -18%;
-  width: 136%;
-  height: 136%;
+  inset: auto;
+  top: 50%;
+  left: 50%;
+  width: 116%;
+  height: 116%;
+  transform: translate(-50%, -50%);
 }
 /* Stacked cards: let a shared min-height flow into the text column. */
 @media (max-width: 1023px) {
