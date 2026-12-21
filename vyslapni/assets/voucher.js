@@ -1,6 +1,10 @@
 (function () {
   'use strict';
 
+  if (typeof window.applyVoucherYear === 'function') {
+    window.applyVoucherYear();
+  }
+
   document.querySelectorAll('a[href="#objednavka"]').forEach(function (link) {
     link.addEventListener('click', function (event) {
       var target = document.getElementById('objednavka');
