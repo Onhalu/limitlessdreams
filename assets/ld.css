@@ -154,6 +154,14 @@ body.menu-open { overflow: hidden; }
   object-fit: contain;
   object-position: center;
 }
+/* Locardo's official mark is nearly square with transparent padding.
+   Scale it in the shared frame so the compass card and LOCARDO wordmark
+   match the visual weight of the other project logos. */
+#projekty .project-logo-frame img[src="/logo-locardo.png"] {
+  inset: -18%;
+  width: 136%;
+  height: 136%;
+}
 /* Stacked cards: let a shared min-height flow into the text column. */
 @media (max-width: 1023px) {
   #projekty .project-card > .grid {
