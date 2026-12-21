@@ -9,9 +9,10 @@ cd "$root"
 missing=0
 count=0
 
-# vandery/ and advent26test/ are separate document roots. Root-relative
+# vandery/, advent26test/ and vyslapni/ are separate document roots. Root-relative
 # /assets/ld-consent.js would 404 there. Vandery has no tracking. The advent
-# test vhost is its own SPA and must not pick up the hub banner.
+# test vhost is its own SPA and must not pick up the hub banner. The vyslapni
+# funnel ships its own consent + GA4 setup under vyslapni/assets/.
 while IFS= read -r -d '' file; do
   count=$((count + 1))
   if ! grep -q '/assets/ld-consent.js' "$file"; then
@@ -30,9 +31,9 @@ while IFS= read -r -d '' file; do
     echo "MISSING Nastavení cookies link: $file"
     missing=1
   fi
-done < <(find . -name '*.html' -not -path './.git/*' -not -path './vandery/*' -not -path './advent26test/*' -print0)
+done < <(find . -name '*.html' -not -path './.git/*' -not -path './vandery/*' -not -path './advent26test/*' -not -path './vyslapni/*' -print0)
 
-if grep -R -n -E 'fonts\.(googleapis|gstatic)\.com' --include='*.html' --include='*.css' --include='*.js' .; then
+if grep -R -n -E 'fonts\.(googleapis|gstatic)\.com' --include='*.html' --include='*.css' --include='*.js' --exclude-dir=vyslapni --exclude-dir=.git .; then
   echo "Google Fonts host is still referenced"
   missing=1
 fi
@@ -89,5 +90,5 @@ if [[ "$missing" -ne 0 ]]; then
   exit 1
 fi
 
-echo "Note: vandery/ and advent26test/ are excluded (standalone subdomains)."
+echo "Note: vandery/, advent26test/ and vyslapni/ are excluded (standalone subdomains)."
 echo "OK: $count HTML pages include cookieconsent 3.1.0, ld-consent.js, and Nastavení cookies"
