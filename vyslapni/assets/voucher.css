@@ -590,6 +590,63 @@ summary:focus-visible {
 }
 .panel-note p { margin: 0; color: var(--vy-bark); }
 
+.challenge-grid {
+  display: grid;
+  gap: 18px;
+}
+.challenge-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(216, 205, 184, 0.95);
+  background: var(--vy-white);
+  color: inherit;
+  text-decoration: none;
+  box-shadow: var(--vy-shadow);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.challenge-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--vy-sage);
+  box-shadow: 0 1px 2px rgba(53, 72, 60, 0.05), 0 18px 36px rgba(53, 72, 60, 0.12);
+}
+.challenge-media {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--vy-beige);
+}
+.challenge-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.challenge-body {
+  display: grid;
+  gap: 8px;
+  padding: 18px 18px 20px;
+}
+.challenge-body strong {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.35rem;
+  color: var(--vy-forest);
+}
+.challenge-body span {
+  color: var(--vy-bark);
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+.challenge-more {
+  margin: 22px 0 0;
+  color: var(--vy-bark);
+}
+.challenge-more a {
+  font-weight: 700;
+  color: var(--vy-forest);
+}
+
 .faq-list { display: grid; gap: 12px; }
 .faq-item {
   background: var(--vy-white);
@@ -735,6 +792,7 @@ summary:focus-visible {
   .steps { grid-template-columns: repeat(3, 1fr); }
   .gains { grid-template-columns: 1fr 1fr; }
   .preview-layout { grid-template-columns: 0.9fr 1.1fr; }
+  .challenge-grid { grid-template-columns: 1fr 1fr; }
   .order-card { padding: 32px; }
   .footer-grid { grid-template-columns: 1.3fr 1fr; align-items: end; }
 }
@@ -749,4 +807,5 @@ summary:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn:hover { transform: none; }
+  .challenge-card:hover { transform: none; }
 }
