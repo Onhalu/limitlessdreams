@@ -99,10 +99,11 @@ h1, h2, h3 {
   min-width: 0;
 }
 .brand img {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: #111;
+  width: 52px;
+  height: 52px;
+  flex: none;
+  object-fit: contain;
+  background: transparent;
 }
 .brand-name {
   font-family: "Playfair Display", Georgia, serif;
@@ -568,27 +569,20 @@ summary:focus-visible {
 .gain h3 { font-size: 1.2rem; margin-bottom: 6px; }
 .gain p { margin: 0; color: var(--vy-text-soft); }
 
+#ukazka h2,
+#ukazka .section-lead {
+  text-align: center;
+}
+#ukazka .section-lead {
+  margin-inline: auto;
+}
 .preview-layout {
-  display: grid;
-  gap: 28px;
-  align-items: start;
-}
-.panel-notes {
-  display: grid;
-  gap: 14px;
-}
-.panel-note {
-  padding: 18px 18px 18px 20px;
-  border-left: 3px solid var(--vy-sage);
-  background: rgba(255, 253, 248, 0.8);
-  border-radius: 0 18px 18px 0;
-}
-.panel-note strong {
   display: block;
-  color: var(--vy-forest);
-  margin-bottom: 4px;
 }
-.panel-note p { margin: 0; color: var(--vy-bark); }
+#ukazka .voucher-frame {
+  width: min(640px, 100%);
+  margin: 0 auto;
+}
 
 .challenge-grid {
   display: grid;
@@ -791,14 +785,16 @@ summary:focus-visible {
   .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 48px; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .gains { grid-template-columns: 1fr 1fr; }
-  .preview-layout { grid-template-columns: 0.9fr 1.1fr; }
   .challenge-grid { grid-template-columns: 1fr 1fr; }
   .order-card { padding: 32px; }
   .footer-grid { grid-template-columns: 1.3fr 1fr; align-items: end; }
 }
 
 @media (max-width: 759px) {
-  .header-inner .btn { padding-inline: 16px; min-height: 42px; font-size: 0.9rem; }
+  .header-inner .btn { padding-inline: 14px; min-height: 42px; font-size: 0.86rem; }
+  .brand { gap: 10px; }
+  .brand img { width: 46px; height: 46px; }
+  .brand-name { font-size: 1.05rem; white-space: nowrap; }
   .brand-tag { display: none; }
   .hero h1 { max-width: none; }
   .wrap { width: min(1120px, calc(100% - 28px)); }
