@@ -100,7 +100,7 @@
       metaPixelLoaded = true;
     }
     if (shouldTrackPurchase() && !purchaseTracked) {
-      window.fbq('track', 'Purchase', { value: 150, currency: 'CZK' });
+      window.fbq('track', 'Purchase', { value: 197, currency: 'CZK' });
       purchaseTracked = true;
     }
   }
