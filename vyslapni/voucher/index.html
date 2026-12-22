@@ -37,63 +37,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/cookieconsent.css" />
   <link rel="stylesheet" href="/assets/voucher.css" />
-
-  <script>
-    (function () {
-      var NEXT_YEAR_ROLLOVER_MONTH = 11;
-      function readYearOverride() {
-        try {
-          var raw = new URLSearchParams(window.location.search).get('year');
-          if (!raw || !/^\d{4}$/.test(raw)) return null;
-          var year = parseInt(raw, 10);
-          if (year < 2025 || year > 2099) return null;
-          return year;
-        } catch (err) {
-          return null;
-        }
-      }
-      function getVoucherYear(now) {
-        var override = readYearOverride();
-        if (override) return override;
-        var date = now instanceof Date ? now : new Date();
-        var month = date.getMonth() + 1;
-        if (month >= NEXT_YEAR_ROLLOVER_MONTH) return date.getFullYear() + 1;
-        return date.getFullYear();
-      }
-      function applyVoucherYear() {
-        var year = String(getVoucherYear());
-        var calendarYear = String(new Date().getFullYear());
-        document.querySelectorAll('[data-voucher-year]').forEach(function (el) {
-          el.textContent = year;
-        });
-        document.querySelectorAll('[data-copyright-year]').forEach(function (el) {
-          el.textContent = calendarYear;
-        });
-        document.title = 'Dárkový voucher na turistickou výzvu ' + year + ' | Vyšlápni.cz';
-        var copyright = document.querySelector('meta[name="copyright"]');
-        if (copyright) {
-          copyright.setAttribute('content', '© ' + calendarYear + ' Limitless Dreams s.r.o., IČ 22512195');
-        }
-        var jsonLd = document.getElementById('voucher-jsonld');
-        if (jsonLd) {
-          jsonLd.textContent = JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'Product',
-            name: 'Dárkový voucher Vyšlápni.cz ' + year,
-            description: 'Dárkový voucher na turistickou výzvu Vyšlápni.cz, platný do 31. 12. ' + year + '. Lze vytisknout na A4, nebo poslat digitálně.',
-            brand: { '@type': 'Brand', name: 'Vyšlápni.cz' },
-            image: 'https://vyslapni.limitlessdreams.cz/voucher/og.jpg',
-            url: 'https://vyslapni.limitlessdreams.cz/voucher/'
-          });
-        }
-        document.documentElement.setAttribute('data-voucher-year-ready', year);
-      }
-      window.NEXT_YEAR_ROLLOVER_MONTH = NEXT_YEAR_ROLLOVER_MONTH;
-      window.getVoucherYear = getVoucherYear;
-      window.applyVoucherYear = applyVoucherYear;
-      document.title = 'Dárkový voucher na turistickou výzvu ' + getVoucherYear() + ' | Vyšlápni.cz';
-    })();
-  </script>
+  <script defer src="/assets/voucher-year.js"></script>
 
   <script type="application/ld+json" id="voucher-jsonld">
   {
@@ -259,7 +203,7 @@
           <article class="step">
             <div class="step-num">1</div>
             <h3>Objednáš a doručíš</h3>
-            <p>Po zaplacení ti e-mailem přijde A4 PDF s unikátním kódem. Vytiskneš ho doma na obyčejnou A4, klidně i černobíle — nebo voucher rovnou pošleš e-mailem či do zprávy.</p>
+            <p>Po zaplacení ti voucher přijde e-mailem. Vytiskneš ho doma na obyčejnou A4, klidně i černobíle — nebo ho rovnou pošleš e-mailem či do zprávy.</p>
           </article>
           <article class="step">
             <div class="step-num">2</div>
@@ -286,7 +230,7 @@
             </div>
             <div>
               <h3>Výběr z turistických výzev</h3>
-              <p>Obdarovaný si vybere turistickou výzvu Vyšlápni.cz a může ji plnit po celý rok <span data-voucher-year>2027</span>. Platnost voucheru je do 31. 12. <span data-voucher-year>2027</span>.</p>
+              <p>Voucher platí na 7 aktivních turistických výzev Vyšlápni.cz. Obdarovaný si jednu vybere a může ji plnit po celý rok <span data-voucher-year>2027</span>. Platnost voucheru je do 31. 12. <span data-voucher-year>2027</span>.</p>
             </div>
           </article>
           <article class="gain">
@@ -294,8 +238,8 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
             </div>
             <div>
-              <h3>PDF s kódem hned po zaplacení</h3>
-              <p>Ihned po zaplacení přijde e-mailem A4 PDF. Unikátní kód je už vepsaný přímo ve voucheru. Můžeš ho vytisknout, nebo poslat digitálně.</p>
+              <h3>Voucher e-mailem hned po zaplacení</h3>
+              <p>Ihned po zaplacení ti voucher přijde e-mailem. Unikátní kód je už vepsaný přímo ve voucheru. Můžeš ho vytisknout, nebo poslat digitálně.</p>
             </div>
           </article>
           <article class="gain">
@@ -313,7 +257,7 @@
             </div>
             <div>
               <h3>Odměna za splnění výzvy</h3>
-              <p>Na konci čeká odměna za splněnou výzvu. Na voucheru je to digitální diplom, který připomene, že se to povedlo.</p>
+              <p>Na konci čeká digitální diplom za splněnou výzvu. Fyzická medaile ve voucheru není — diplom přijde elektronicky a připomene, že se to povedlo.</p>
             </div>
           </article>
         </div>
@@ -432,11 +376,11 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary>Jak rychle voucher přijde?</summary>
-            <p>Ihned po zaplacení e-mailem. Dostaneš hotové A4 PDF s unikátním kódem už vepsaným ve voucheru. Můžeš ho vytisknout, nebo poslat digitálně e-mailem či do zprávy.</p>
+            <p>Ihned po zaplacení ti voucher přijde e-mailem. Můžeš ho vytisknout, nebo poslat digitálně e-mailem či do zprávy.</p>
           </details>
           <details class="faq-item">
             <summary>Jak dlouho platí?</summary>
-            <p>Do 31. 12. <span data-voucher-year>2027</span>. Obdarovaný může výzvu vyrazit a plnit po celý rok <span data-voucher-year>2027</span>.</p>
+            <p>Do 31. 12. <span data-voucher-year>2027</span>. Obdarovaný může na výzvu vyrazit a plnit ji po celý rok <span data-voucher-year>2027</span>.</p>
           </details>
           <details class="faq-item">
             <summary>Jak obdarovaný kód uplatní?</summary>
@@ -453,9 +397,9 @@
     <section class="section section-alt" id="vyzvy" aria-labelledby="vyzvy-title">
       <div class="wrap">
         <h2 id="vyzvy-title">Na jaké výzvy může obdarovaný vyrazit?</h2>
-        <p class="section-lead">Ukázka výzev, ze kterých si obdarovaný může vybrat. Každá karta otevře detail výzvy na Vyšlápni.cz.</p>
+        <p class="section-lead">Voucher platí na 7 aktivních výzev Vyšlápni.cz. Níže je ukázka; každou kartu otevřeš jako detail výzvy. Po splnění čeká digitální diplom.</p>
         <div class="challenge-grid">
-          <a class="challenge-card" href="https://vyslapni.cz/vylet/toulky-palavou/" target="_blank" rel="noopener">
+          <a class="challenge-card" href="https://vyslapni.cz/vylet/toulky-palavou/" target="_blank" rel="noopener noreferrer">
             <span class="challenge-media">
               <img src="https://vyslapni.cz/wp-content/uploads/2025/03/toulky-palavou-3.webp" alt="Toulky Pálavou — turistická výzva Vyšlápni.cz" width="900" height="1200" loading="lazy" />
             </span>
@@ -464,7 +408,7 @@
               <span>10 turistických míst v srdci Pálavy a Lednicko-valtického areálu. Objevíš památky, rozhledny i nejkrásnější výhledy jižní Moravy.</span>
             </span>
           </a>
-          <a class="challenge-card" href="https://vyslapni.cz/vylet/poutni-zahady-moravy/" target="_blank" rel="noopener">
+          <a class="challenge-card" href="https://vyslapni.cz/vylet/poutni-zahady-moravy/" target="_blank" rel="noopener noreferrer">
             <span class="challenge-media">
               <img src="https://vyslapni.cz/wp-content/uploads/2026/01/IMG_6219-scaled-e1768932716886.jpeg" alt="Poutní záhady Moravy — turistická výzva Vyšlápni.cz" width="1200" height="800" loading="lazy" />
             </span>
@@ -473,7 +417,7 @@
               <span>8 silných míst napříč Moravou — kaple, poutní areály, jeskyně i vrcholy s atmosférou, historií a klidem pro duši.</span>
             </span>
           </a>
-          <a class="challenge-card" href="https://vyslapni.cz/vylet/na-strechu-beskyd/" target="_blank" rel="noopener">
+          <a class="challenge-card" href="https://vyslapni.cz/vylet/na-strechu-beskyd/" target="_blank" rel="noopener noreferrer">
             <span class="challenge-media">
               <img src="https://vyslapni.cz/wp-content/uploads/2025/05/IMG_3283-scaled-e1755545282764.jpeg" alt="Na střechu Beskyd — turistická výzva Vyšlápni.cz" width="1200" height="800" loading="lazy" />
             </span>
@@ -482,7 +426,7 @@
               <span>8 horských míst a nejvyšších vrcholů Beskyd. Poctivá horská výzva pro každého, kdo má rád výšlapy a široké rozhledy.</span>
             </span>
           </a>
-          <a class="challenge-card" href="https://vyslapni.cz/vylet/tajemstvi-ceskeho-stredohori/" target="_blank" rel="noopener">
+          <a class="challenge-card" href="https://vyslapni.cz/vylet/tajemstvi-ceskeho-stredohori/" target="_blank" rel="noopener noreferrer">
             <span class="challenge-media">
               <img src="https://vyslapni.cz/wp-content/uploads/2026/06/Unknown-1024x768.jpg" alt="Tajemství Českého středohoří — turistická výzva Vyšlápni.cz" width="1024" height="768" loading="lazy" />
             </span>
@@ -492,14 +436,14 @@
             </span>
           </a>
         </div>
-        <p class="challenge-more">Více výzev najdeš na <a href="https://vyslapni.cz/vylety/" target="_blank" rel="noopener">vyslapni.cz/vylety</a>.</p>
+        <p class="challenge-more">Všech 7 aktivních výzev najdeš na <a href="https://vyslapni.cz/vylety/" target="_blank" rel="noopener noreferrer">vyslapni.cz/vylety</a>.</p>
       </div>
     </section>
 
     <section class="section order" id="objednavka" aria-labelledby="objednavka-title">
       <div class="wrap">
         <h2 id="objednavka-title">Objednej dárkový voucher</h2>
-        <p class="section-lead">Cenu a platební metody uvidíš ve formuláři. Po zaplacení ti voucher přijde e-mailem jako PDF.</p>
+        <p class="section-lead">Cenu a platební metody uvidíš ve formuláři. Po zaplacení ti voucher přijde e-mailem.</p>
         <div class="order-card">
           <p class="order-note">Vyplň údaje, zaplať kartou, převodem nebo QR platbou. Voucher můžeš ještě dnes vytisknout a darovat, nebo ho poslat digitálně.</p>
           <script type="text/javascript" src="https://form.fapi.cz/script.php?id=a2a617a1-e1cf-46fa-bb68-dc26749aa24b"></script>
@@ -513,7 +457,8 @@
       <div>
         <p class="footer-brand">Vyšlápni.cz</p>
         <p class="footer-meta">
-          © <span data-copyright-year>2026</span> Limitless Dreams s.r.o., IČ 22512195, DIČ CZ22512195<br />
+          © <span data-copyright-year>2026</span> Limitless Dreams s.r.o., IČO 22512195, DIČ CZ22512195<br />
+          zapsaná v obchodním rejstříku vedeném Městským soudem v Praze, oddíl C, vložka 417693<br />
           Na Folimance 2155/15, 120 00 Praha 2<br />
           <a href="mailto:ahoj@vyslapni.cz">ahoj@vyslapni.cz</a>
           ·
@@ -521,15 +466,14 @@
         </p>
       </div>
       <p class="footer-links">
-        <a href="https://vyslapni.cz/obchodni-podminky/">Obchodní podmínky</a>
-        <a href="https://vyslapni.cz/ochrana-osobnich-udaju/">Ochrana osobních údajů</a>
+        <a href="https://www.limitlessdreams.cz/obchodni-podminky/">Obchodní podmínky</a>
+        <a href="https://www.limitlessdreams.cz/ochrana-osobnich-udaju/">Ochrana osobních údajů</a>
         <a href="https://vyslapni.cz/cookies/">Cookies</a>
         <button type="button" data-cc="show-preferencesModal">Nastavení cookies</button>
       </p>
     </div>
   </footer>
 
-  <script>window.applyVoucherYear && window.applyVoucherYear();</script>
   <script src="/assets/cookieconsent.umd.js"></script>
   <script src="/assets/voucher-consent.js"></script>
   <script src="/assets/voucher.js"></script>
