@@ -33,7 +33,9 @@
     document.querySelectorAll('[data-copyright-year]').forEach(function (el) {
       el.textContent = calendarYear;
     });
-    document.title = 'Dárkový voucher na turistickou výzvu ' + year + ' | Vyšlápni.cz';
+    if (document.getElementById('voucher-jsonld') || document.querySelector('[data-voucher-year]')) {
+      document.title = 'Dárkový voucher na turistickou výzvu ' + year + ' | Vyšlápni.cz';
+    }
     var copyright = document.querySelector('meta[name="copyright"]');
     if (copyright) {
       copyright.setAttribute('content', '© ' + calendarYear + ' Limitless Dreams s.r.o., IČ 22512195');
