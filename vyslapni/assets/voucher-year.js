@@ -44,7 +44,7 @@
         '@context': 'https://schema.org',
         '@type': 'Product',
         name: 'Dárkový voucher Vyšlápni.cz ' + year,
-        description: 'Dárkový voucher na turistickou výzvu Vyšlápni.cz, platný do 31. 12. ' + year + '. Lze vytisknout na A4, nebo poslat digitálně.',
+        description: 'Dárkový voucher na turistickou výzvu Vyšlápni.cz, platný 1 rok od zakoupení. Lze vytisknout na A4, nebo poslat digitálně.',
         brand: { '@type': 'Brand', name: 'Vyšlápni.cz' },
         image: 'https://vyslapni.limitlessdreams.cz/voucher/og.jpg',
         url: 'https://vyslapni.limitlessdreams.cz/voucher/'

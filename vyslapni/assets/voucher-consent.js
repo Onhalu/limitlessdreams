@@ -1,13 +1,16 @@
 /* Vyšlápni.cz voucher funnel cookie consent.
    Library: vanilla-cookieconsent 3.1.0 (pinned), self-hosted in /assets/.
    Consent Mode v2 Basic: GA4 G-209VK81L1T loads only after analytics opt-in.
-   Purchase conversions stay inside the FAPI form; this page never fires them. */
+   Meta Pixel 2488131608233788 loads only after marketing opt-in. */
 (function () {
   'use strict';
 
   var CC_VERSION = '3.1.0';
   var GA_MEASUREMENT_ID = 'G-209VK81L1T';
+  var META_PIXEL_ID = '2488131608233788';
   var gaConfigured = false;
+  var metaPixelLoaded = false;
+  var purchaseTracked = false;
 
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
@@ -54,18 +57,68 @@
     }
   }
 
+  function shouldTrackPurchase() {
+    if (window.__VOUCHER_TRACK_PURCHASE__ === true) return true;
+    return !!(document.body && document.body.dataset.trackPurchase === 'true');
+  }
+
+  function findMetaPixelScript() {
+    var marked = document.querySelector('script[data-vy-fbevents="' + META_PIXEL_ID + '"]');
+    if (marked) return marked;
+    var scripts = document.getElementsByTagName('script');
+    for (var i = 0; i < scripts.length; i++) {
+      var src = scripts[i].getAttribute('src') || '';
+      if (src.indexOf('connect.facebook.net/en_US/fbevents.js') !== -1) return scripts[i];
+    }
+    return null;
+  }
+
+  function ensureMetaPixelStub() {
+    if (window.fbq) return;
+    var n = window.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!window._fbq) window._fbq = n;
+    n.push = n;
+    n.loaded = true;
+    n.version = '2.0';
+    n.queue = [];
+  }
+
+  function loadMetaPixel() {
+    ensureMetaPixelStub();
+    if (!findMetaPixelScript()) {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      script.setAttribute('data-vy-fbevents', META_PIXEL_ID);
+      (document.head || document.documentElement).appendChild(script);
+    }
+    if (!metaPixelLoaded) {
+      window.fbq('init', META_PIXEL_ID);
+      window.fbq('track', 'PageView');
+      metaPixelLoaded = true;
+    }
+    if (shouldTrackPurchase() && !purchaseTracked) {
+      window.fbq('track', 'Purchase', { value: 150, currency: 'CZK' });
+      purchaseTracked = true;
+    }
+  }
+
   function syncConsentMode() {
     var analytics = !!(window.CookieConsent && CookieConsent.acceptedCategory('analytics'));
+    var marketing = !!(window.CookieConsent && CookieConsent.acceptedCategory('marketing'));
     window.gtag('consent', 'update', {
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied',
+      ad_storage: marketing ? 'granted' : 'denied',
+      ad_user_data: marketing ? 'granted' : 'denied',
+      ad_personalization: marketing ? 'granted' : 'denied',
       analytics_storage: analytics ? 'granted' : 'denied',
       functionality_storage: 'denied',
       personalization_storage: 'denied',
       security_storage: 'granted'
     });
     if (analytics) loadGoogleAnalytics();
+    if (marketing) loadMetaPixel();
   }
 
   function cookieTable(rows) {
@@ -112,10 +165,19 @@
     }
   ];
 
+  var marketingRows = [
+    {
+      name: '_fbp',
+      domain: 'vyslapni.limitlessdreams.cz',
+      description: 'Meta Pixel (Meta Platforms Ireland Limited). Rozliší prohlížeč pro měření reklamních kampaní a retargeting. Uloží se jen po souhlasu s marketingovými cookies.',
+      expiration: '3 měsíce'
+    }
+  ];
+
   if (!window.CookieConsent || typeof CookieConsent.run !== 'function') return;
 
   CookieConsent.run({
-    revision: 1,
+    revision: 2,
     mode: 'opt-in',
     hideFromBots: false,
     disablePageInteraction: false,
@@ -156,6 +218,19 @@
         services: {
           ga: { label: 'Google Analytics 4' }
         }
+      },
+      marketing: {
+        enabled: false,
+        readOnly: false,
+        autoClear: {
+          cookies: [
+            { name: '_fbp' },
+            { name: '_fbc' }
+          ]
+        },
+        services: {
+          meta: { label: 'Meta Pixel' }
+        }
       }
     },
     onFirstConsent: syncConsentMode,
@@ -167,7 +242,7 @@
         cs: {
           consentModal: {
             title: 'Souhlas s cookies',
-            description: 'Aby web a objednávka fungovaly, používáme nezbytné cookies (formulář FAPI a technickou cookie hostingu). Google Analytics 4 se načte jen po souhlasu s analytikou. Nákupní konverzi měří FAPI formulář, tahle stránka ji znovu neposílá. <a class="cc__link" href="https://vyslapni.cz/cookies/">Více o cookies</a>',
+            description: 'Aby web a objednávka fungovaly, používáme nezbytné cookies (formulář FAPI a technickou cookie hostingu). Google Analytics 4 se načte jen po souhlasu s analytikou. Meta Pixel se načte jen po souhlasu s marketingovými cookies. <a class="cc__link" href="https://vyslapni.cz/cookies/">Více o cookies</a>',
             acceptAllBtn: 'Přijmout vše',
             acceptNecessaryBtn: 'Odmítnout vše',
             showPreferencesBtn: 'Nastavení'
@@ -182,11 +257,11 @@
             sections: [
               {
                 title: 'Jak cookies používáme',
-                description: 'Nezbytné cookies jsou vždy zapnuté. Analytiku zapneš jen ty. Volbu změníš kdykoli odkazem Nastavení cookies v patičce nebo na stránce <a class="cc__link" href="https://vyslapni.cz/cookies/">Cookies</a>.'
+                description: 'Nezbytné cookies jsou vždy zapnuté. Analytiku a marketing zapneš jen ty. Volbu změníš kdykoli odkazem Nastavení cookies v patičce nebo na stránce <a class="cc__link" href="https://vyslapni.cz/cookies/">Cookies</a>.'
               },
               {
                 title: 'Nezbytné',
-                description: 'Potřebné pro zobrazení webu a odeslání objednávky. Nelze je vypnout. Objednávkový formulář FAPI se načítá vždy, i když odmítneš analytiku.',
+                description: 'Potřebné pro zobrazení webu a odeslání objednávky. Nelze je vypnout. Objednávkový formulář FAPI se načítá vždy, i když odmítneš analytiku nebo marketing.',
                 linkedCategory: 'necessary',
                 cookieTable: cookieTable(necessaryRows)
               },
@@ -195,6 +270,12 @@
                 description: 'Google Analytics 4 (Google Ireland Limited / Google LLC), měřicí ID G-209VK81L1T. Ve výchozím stavu vypnutá. Měřicí kód se načte až po souhlasu a do té doby zůstává analytics_storage odmítnutý (Consent Mode v2). Po souhlasu se mohou uložit cookies _ga a _ga_*.',
                 linkedCategory: 'analytics',
                 cookieTable: cookieTable(analyticsRows)
+              },
+              {
+                title: 'Marketing',
+                description: 'Meta Pixel (Meta Platforms Ireland Limited), ID 2488131608233788. Ve výchozím stavu vypnutý. Slouží k měření reklamních kampaní a retargetingu. Kód z connect.facebook.net se načte až po souhlasu. Po souhlasu se může uložit cookie _fbp.',
+                linkedCategory: 'marketing',
+                cookieTable: cookieTable(marketingRows)
               }
             ]
           }
