@@ -33,7 +33,9 @@
     document.querySelectorAll('[data-copyright-year]').forEach(function (el) {
       el.textContent = calendarYear;
     });
-    document.title = 'Dárkový voucher na turistickou výzvu ' + year + ' | Vyšlápni.cz';
+    if (document.getElementById('voucher-jsonld') || document.querySelector('[data-voucher-year]')) {
+      document.title = 'Dárkový voucher na turistickou výzvu ' + year + ' | Vyšlápni.cz';
+    }
     var copyright = document.querySelector('meta[name="copyright"]');
     if (copyright) {
       copyright.setAttribute('content', '© ' + calendarYear + ' Limitless Dreams s.r.o., IČ 22512195');
@@ -44,7 +46,7 @@
         '@context': 'https://schema.org',
         '@type': 'Product',
         name: 'Dárkový voucher Vyšlápni.cz ' + year,
-        description: 'Dárkový voucher na turistickou výzvu Vyšlápni.cz, platný do 31. 12. ' + year + '. Lze vytisknout na A4, nebo poslat digitálně.',
+        description: 'Dárkový voucher na turistickou výzvu Vyšlápni.cz, platný 1 rok od zakoupení. Lze vytisknout na A4, nebo poslat digitálně.',
         brand: { '@type': 'Brand', name: 'Vyšlápni.cz' },
         image: 'https://vyslapni.limitlessdreams.cz/voucher/og.jpg',
         url: 'https://vyslapni.limitlessdreams.cz/voucher/'

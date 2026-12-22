@@ -668,6 +668,36 @@ summary:focus-visible {
   color: var(--vy-text-soft);
 }
 
+.thanks {
+  padding: 56px 0 88px;
+}
+.thanks-card {
+  max-width: 720px;
+  background: var(--vy-white);
+  border: 1px solid rgba(216, 205, 184, 0.95);
+  border-radius: 32px;
+  padding: 28px 22px 32px;
+  box-shadow: var(--vy-shadow);
+}
+.thanks-card h1 {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  max-width: 14ch;
+}
+.thanks-card p {
+  margin: 16px 0 0;
+  color: var(--vy-text-soft);
+}
+.thanks-card a.mail {
+  font-weight: 700;
+  color: var(--vy-forest);
+}
+.thanks-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
 .order {
   padding-bottom: 88px;
 }
@@ -782,6 +812,8 @@ summary:focus-visible {
 
 @media (min-width: 760px) {
   .hero { padding-top: 64px; }
+  .thanks { padding-top: 72px; }
+  .thanks-card { padding: 36px 32px 40px; }
   .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 48px; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .gains { grid-template-columns: 1fr 1fr; }
