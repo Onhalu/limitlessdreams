@@ -15,6 +15,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build blog from Markdown
+        run: node scripts/build-blog.mjs
+
       - name: Validate FTP secrets
         env:
           FTP_HOST: ${{ secrets.WEDOS_FTP_HOST }}
@@ -43,7 +50,7 @@ jobs:
           test -f sitemap.xml
           grep -qx 'Sitemap: https://www.limitlessdreams.cz/sitemap.xml' robots.txt
           python3 -c 'import xml.etree.ElementTree as ET; ET.parse("sitemap.xml")'
-          mapfile -t FILES < <(find . -type f             ! -path './.git/*'             ! -path './.github/*'             ! -name 'preview-*.png'             ! -name 'moodboard*.png'             ! -name 'test-*.png'             ! -name 'localtunnel*.tgz'             ! -name 'CNAME'             ! -name '.DS_Store'             ! -name '.last-wedos-deploy-sha'             | sed 's|^\./||' | sort)
+          mapfile -t FILES < <(find . -type f             ! -path './.git/*'             ! -path './.github/*'             ! -path './blog/posts/*'             ! -path './scripts/*'             ! -path './blog/README.md'             ! -name 'preview-*.png'             ! -name 'moodboard*.png'             ! -name 'test-*.png'             ! -name 'localtunnel*.tgz'             ! -name 'CNAME'             ! -name '.DS_Store'             ! -name '.last-wedos-deploy-sha'             | sed 's|^\./||' | sort)
           echo "Uploading ${#FILES[@]} files to host(len=${#FTP_HOST})"
           ok=0
           fail=0
