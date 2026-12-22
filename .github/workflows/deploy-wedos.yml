@@ -150,7 +150,9 @@ jobs:
           set -euo pipefail
           test -f vyslapni/index.html
           test -f vyslapni/voucher/index.html
+          test -f vyslapni/.htaccess
           mapfile -t FILES < <(find vyslapni -type f ! -name '.DS_Store' | sed 's|^vyslapni/||' | sort)
+          printf '%s\n' "${FILES[@]}" | grep -qx '.htaccess'
           echo "Uploading ${#FILES[@]} files to domains/vyslapni.limitlessdreams.cz/ on host(len=${#FTP_HOST})"
           ok=0
           fail=0
