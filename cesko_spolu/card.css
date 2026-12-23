@@ -188,9 +188,19 @@ body {
   transform: none;
 }
 
+.card-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  width: 100%;
+  margin: 0 0 16px;
+}
+
 .card-wiki {
-  align-self: flex-start;
-  margin: auto 0 16px;
+  margin: 0;
+  flex-shrink: 0;
   color: var(--olive);
   font-size: 14px;
   font-weight: 500;
@@ -202,6 +212,32 @@ body {
 .card-wiki:hover {
   color: var(--olive);
   opacity: 0.85;
+}
+
+.card-source {
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--olive-75);
+  text-align: right;
+  margin-left: auto;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.card-source a {
+  color: var(--olive-75);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.card-source a:hover,
+.card-source a:focus-visible {
+  color: var(--olive);
+}
+
+.card-source a:focus-visible {
+  outline: 2px solid #9c9a7b;
+  outline-offset: 2px;
 }
 
 /* Index listing */
