@@ -57,19 +57,44 @@ def render_card(card: dict) -> str:
     has_image = bool(card.get("has_image"))
     if has_image:
         circle_class = "card-circle"
-        visual = f'<img src="../img/{card_id}.webp" alt="{name}">'
+        img_src = f"../img/{card_id}.webp"
+        cache_bust = card.get("img_cache_bust")
+        if cache_bust:
+            img_src = f"{img_src}?v={int(cache_bust)}"
+        visual = f'<img src="{img_src}" alt="{name}">'
     else:
         circle_class = "card-circle card-circle--placeholder"
         initials = escape(initials_from_name(str(card["nazev"])))
         visual = f'<span class="card-initials" aria-hidden="true">{initials}</span>'
 
     wiki_url = card.get("wiki_url")
-    wiki_link = ""
+    wiki_anchor = ""
     if wiki_url:
-        wiki_link = (
-            f'\n      <a class="card-wiki" href="{escape(wiki_url)}" '
+        wiki_anchor = (
+            f'<a class="card-wiki" href="{escape(wiki_url)}" '
             'rel="noopener" target="_blank">Wikipedie</a>'
         )
+
+    source_span = ""
+    if card.get("own_work") is False:
+        author = card.get("img_author")
+        license_name = card.get("img_license")
+        img_url = card.get("img_url")
+        if not author or not license_name or not img_url:
+            raise ValueError(f"Card {card_id} is missing image attribution")
+        if not str(img_url).startswith("https://"):
+            raise ValueError(f"Card {card_id} attribution URL must use https://")
+        source_span = (
+            f'<span class="card-source">Zdroj: <a href="{escape(img_url)}" '
+            f'rel="noopener" target="_blank">{escape(author)} ({escape(license_name)})</a></span>'
+        )
+
+    links = ""
+    if wiki_anchor or source_span:
+        inner = wiki_anchor
+        if source_span:
+            inner = f"{inner}\n        {source_span}" if inner else source_span
+        links = f'\n      <div class="card-links">\n        {inner}\n      </div>'
 
     cta = (
         '\n      <a class="card-cta" href="https://vyslapni.cz/vylety/" '
@@ -87,7 +112,7 @@ def render_card(card: dict) -> str:
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <title>{name} · Česko spolu</title>
-    <link rel="stylesheet" href="../card.css?v=consent1">
+    <link rel="stylesheet" href="../card.css?v=source1">
     <link rel="stylesheet" href="/assets/cookieconsent.css?v=consent1">
     <link rel="stylesheet" href="/assets/ld.css?v=consent1">
   </head>
@@ -97,13 +122,13 @@ def render_card(card: dict) -> str:
       <p class="card-region">{region_line}</p>
       <div class="{circle_class}"{aria}>{visual}</div>
       <p class="card-type">{kind} · <span class="card-id">#{id_padded}</span></p>
-      <div class="card-fact"><p>{fact}</p></div>{wiki_link}{cta}
+      <div class="card-fact"><p>{fact}</p></div>{links}{cta}
     </main>
     <footer class="card-footer">
       <a href="/cookies/" data-cc="show-preferencesModal">Nastavení cookies</a>
     </footer>
     <script src="/assets/cookieconsent.umd.js?v=consent1"></script>
-    <script src="/assets/ld-consent.js?v=consent1"></script>
+    <script src="/assets/ld-consent.js?v=consent2"></script>
   </body>
 </html>
 '''
@@ -138,7 +163,7 @@ def render_index(cards: list[dict]) -> str:
       <a href="/cookies/" data-cc="show-preferencesModal">Nastavení cookies</a>
     </footer>
     <script src="/assets/cookieconsent.umd.js?v=consent1"></script>
-    <script src="/assets/ld-consent.js?v=consent1"></script>
+    <script src="/assets/ld-consent.js?v=consent2"></script>
   </body>
 </html>
 '''

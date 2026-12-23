@@ -12,7 +12,11 @@
     "wiki_title": "Adršpašsko-teplické skály",
     "wiki_url": "https://cs.wikipedia.org/wiki/Adr%C5%A1pa%C5%A1sko-teplick%C3%A9_sk%C3%A1ly",
     "img": "img/1.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Dezidor",
+    "img_url": "https://cs.wikipedia.org/wiki/Adršpašsko-teplické_skály#/media/Soubor:Adršpašskoteplické_skály_(17).jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 2,
@@ -27,7 +31,11 @@
     "wiki_title": "Baťův kanál",
     "wiki_url": "https://cs.wikipedia.org/wiki/Ba%C5%A5%C5%AFv_kan%C3%A1l",
     "img": "img/2.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Fojsinek",
+    "img_url": "https://commons.wikimedia.org/w/index.php?title=Special:Search&limit=20&offset=20&profile=default&search=Baťův+kanál&ns0=1&ns6=1&ns12=1&ns14=1&ns100=1&ns106=1#/media/File:Baťův_kanál_-_Uherské_Hradiště_-_Babice_-_15.JPG",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 3,
@@ -42,7 +50,11 @@
     "wiki_title": "Bedřichov (okres Jablonec nad Nisou)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Bed%C5%99ichov_(okres_Jablonec_nad_Nisou)",
     "img": "img/3.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Glasbakje64",
+    "img_url": "https://cs.wikipedia.org/wiki/Bedřichov_(okres_Jablonec_nad_Nisou)#/media/Soubor:Skipiste_Bedrichov_2006.jpg",
+    "img_license": "Volné dílo"
   },
   {
     "id": 4,
@@ -57,7 +69,11 @@
     "wiki_title": "Bezděz (hrad)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Bezd%C4%9Bz_(hrad)",
     "img": "img/4.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Jan Sovka aka sovicka",
+    "img_url": "https://cs.wikipedia.org/wiki/Bezděz_(hrad)#/media/Soubor:Bezdez.jpg",
+    "img_license": "CC BY 2.5"
   },
   {
     "id": 5,
@@ -72,7 +88,11 @@
     "wiki_title": "Blaník",
     "wiki_url": "https://cs.wikipedia.org/wiki/Blan%C3%ADk",
     "img": "img/5.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 6,
@@ -87,7 +107,11 @@
     "wiki_title": "Blatenský vrch",
     "wiki_url": "https://cs.wikipedia.org/wiki/Blatensk%C3%BD_vrch",
     "img": "img/6.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Tuten",
+    "img_url": "https://cs.wikipedia.org/wiki/Blatenský_vrch#/media/Soubor:Blatensky_vrch1.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 7,
@@ -102,7 +126,11 @@
     "wiki_title": "Boubínský prales",
     "wiki_url": "https://cs.wikipedia.org/wiki/Boub%C3%ADnsk%C3%BD_prales",
     "img": "img/7.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Chmee2",
+    "img_url": "https://cs.wikipedia.org/wiki/Boubínský_prales#/media/Soubor:National_nature_reserve_Boubinsky_prales_in_2011_(6).JPG",
+    "img_license": "CC BY 3.0"
   },
   {
     "id": 8,
@@ -117,7 +145,11 @@
     "wiki_title": "Boží Dar",
     "wiki_url": "https://cs.wikipedia.org/wiki/Bo%C5%BE%C3%AD_Dar",
     "img": "img/8.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Zorka Sojka",
+    "img_url": "https://cs.wikipedia.org/wiki/Boží_Dar#/media/Soubor:Boží_Dar_radnice_12.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 9,
@@ -132,7 +164,11 @@
     "wiki_title": "Černé jezero",
     "wiki_url": "https://cs.wikipedia.org/wiki/%C4%8Cern%C3%A9_jezero",
     "img": "img/9.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Mgr. Zdeněk Kubeš",
+    "img_url": "https://cs.wikipedia.org/wiki/Černé_jezero#/media/Soubor:Černé_jezero_zabírané_z_karové_stěny.JPG",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 10,
@@ -147,7 +183,11 @@
     "wiki_title": "Čertův mlýn (Moravskoslezské Beskydy)",
     "wiki_url": "https://cs.wikipedia.org/wiki/%C4%8Cert%C5%AFv_ml%C3%BDn_(Moravskoslezsk%C3%A9_Beskydy)",
     "img": "img/10.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "MartinVeselka",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Čertův_stůl,_Moravskoslezské_Beskydy#/media/File:NPR_Kněhyně_-_Čertův_mlýn_(Čertův_stůl_na_Čertově_mlýně,_1206_m).jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 11,
@@ -162,7 +202,11 @@
     "wiki_title": "Český Krumlov",
     "wiki_url": "https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%BD_Krumlov",
     "img": "img/11.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Xth-Floor",
+    "img_url": "https://cs.wikipedia.org/wiki/Český_Krumlov#/media/Soubor:Český_Krumlov,_historické_jádro.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 12,
@@ -177,7 +221,11 @@
     "wiki_title": "Dalimilova rozhledna",
     "wiki_url": "https://cs.wikipedia.org/wiki/Dalimilova_rozhledna",
     "img": "img/12.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Adam Petlach",
+    "img_url": "https://cs.wikipedia.org/wiki/Dalimilova_rozhledna#/media/Soubor:Dalimilova_rozhledna_-_pohled_z_dronu.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 13,
@@ -192,7 +240,11 @@
     "wiki_title": "Deštné v Orlických horách",
     "wiki_url": "https://cs.wikipedia.org/wiki/De%C5%A1tn%C3%A9_v_Orlick%C3%BDch_hor%C3%A1ch",
     "img": "img/13.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Palickap",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Views_of_Deštné_v_Orlických_horách#/media/File:Deštné_v_Orlických_horách,_celkový_pohled_(4).jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 14,
@@ -207,7 +259,11 @@
     "wiki_title": "Devět skal",
     "wiki_url": "https://cs.wikipedia.org/wiki/Dev%C4%9Bt_skal",
     "img": "img/14.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 15,
@@ -222,7 +278,11 @@
     "wiki_title": "Horní Planá",
     "wiki_url": "https://cs.wikipedia.org/wiki/Horn%C3%AD_Plan%C3%A1",
     "img": "img/15.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Hans Weingartz",
+    "img_url": "https://cs.wikipedia.org/wiki/Horní_Planá#/media/Soubor:STIFTHS.jpg",
+    "img_license": "CC BY-SA 2.0 de"
   },
   {
     "id": 16,
@@ -237,7 +297,11 @@
     "wiki_title": "Horská Kvilda",
     "wiki_url": "https://cs.wikipedia.org/wiki/Horsk%C3%A1_Kvilda",
     "img": "img/16.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Mojmir Churavy",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Horská_Kvilda#/media/File:Horska.Kvilda.Sumava.Hamerske.Domky.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 17,
@@ -252,7 +316,11 @@
     "wiki_title": "Bečov nad Teplou (hrad)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Be%C4%8Dov_nad_Teplou_(hrad)",
     "img": "img/17.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Lucie Krotilova",
+    "img_url": "https://cs.wikipedia.org/wiki/Bečov_nad_Teplou_(hrad)#/media/Soubor:Bečov_nad_Teplou,_hrad_a_zámek.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 18,
@@ -267,7 +335,11 @@
     "wiki_title": "Buchlov",
     "wiki_url": "https://cs.wikipedia.org/wiki/Buchlov",
     "img": "img/18.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Mercy",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Buchlov#/media/File:The_Buchlov_Castle.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 19,
@@ -282,7 +354,12 @@
     "wiki_title": "Hasištejn",
     "wiki_url": "https://cs.wikipedia.org/wiki/Hasi%C5%A1tejn",
     "img": "img/19.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Lukáš Kalista",
+    "img_url": "https://cs.wikipedia.org/wiki/Hasištejn#/media/Soubor:Hasištejn_-_pohled_na_starý_palác_s_kaplí,_točitým_schodištěm_a_třetí_hradní_bránu.jpg",
+    "img_license": "CC BY-SA 4.0",
+    "img_cache_bust": 2
   },
   {
     "id": 20,
@@ -297,7 +374,12 @@
     "wiki_title": "Helfštýn",
     "wiki_url": "https://cs.wikipedia.org/wiki/Helf%C5%A1t%C3%BDn",
     "img": "img/20.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Bjalek Michal",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Hussite_Tower_in_Helfštýn#/media/File:Hrad_Helfštýn,_zřícenina_(Týn_nad_Bečvou15.JPG",
+    "img_license": "CC BY-SA 3.0",
+    "img_cache_bust": 2
   },
   {
     "id": 21,
@@ -312,7 +394,11 @@
     "wiki_title": "Karlštejn",
     "wiki_url": "https://cs.wikipedia.org/wiki/Karl%C5%A1tejn",
     "img": "img/21.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Radomír Šalda",
+    "img_url": "https://commons.wikimedia.org/wiki/File:Karlštejn_in_winter.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 22,
@@ -327,7 +413,11 @@
     "wiki_title": "Kašperk",
     "wiki_url": "https://cs.wikipedia.org/wiki/Ka%C5%A1perk",
     "img": "img/22.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Jiří Strašek",
+    "img_url": "https://cs.wikipedia.org/wiki/Kašperk#/media/Soubor:Podzim_na_Kašperku.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 23,
@@ -342,7 +432,11 @@
     "wiki_title": "Loket (hrad)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Loket_(hrad)",
     "img": "img/23.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Pakos",
+    "img_url": "https://cs.wikipedia.org/wiki/Loket_(hrad)#/media/Soubor:Loket0809.JPG",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 24,
@@ -357,7 +451,11 @@
     "wiki_title": "Pernštejn (hrad)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Pern%C5%A1tejn_(hrad)",
     "img": "img/24.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 25,
@@ -372,7 +470,11 @@
     "wiki_title": "Potštejn (hrad)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Pot%C5%A1tejn_(hrad)",
     "img": "img/25.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 26,
@@ -387,7 +489,11 @@
     "wiki_title": "Rožmberk (hrad)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Ro%C5%BEmberk_(hrad)",
     "img": "img/26.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Pastorius",
+    "img_url": "https://cs.wikipedia.org/wiki/Rožmberk_(hrad)#/media/Soubor:Hrad_rozmberk_2.JPG",
+    "img_license": "CC BY 3.0"
   },
   {
     "id": 27,
@@ -402,7 +508,11 @@
     "wiki_title": "Hradec Králové",
     "wiki_url": "https://cs.wikipedia.org/wiki/Hradec_Kr%C3%A1lov%C3%A9",
     "img": "img/27.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Vít Luštinec",
+    "img_url": "https://cs.wikipedia.org/wiki/Hradec_Králové#/media/Soubor:Katedrala_sv._Ducha_Hradec_Kralove_–_letecky_pohled.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 28,
@@ -417,7 +527,11 @@
     "wiki_title": "Jáchymov",
     "wiki_url": "https://cs.wikipedia.org/wiki/J%C3%A1chymov",
     "img": "img/28.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Jirka.h23",
+    "img_url": "https://cs.wikipedia.org/wiki/Jáchymov#/media/Soubor:Jachymov_altan.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 29,
@@ -432,7 +546,11 @@
     "wiki_title": "Jeseník",
     "wiki_url": "https://cs.wikipedia.org/wiki/Jesen%C3%ADk",
     "img": "img/29.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Tomáš Neuwirth",
+    "img_url": "https://cs.wikipedia.org/wiki/Jeseník#/media/Soubor:Masarykovo_náměstí_v_Jeseníku.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 30,
@@ -447,7 +565,11 @@
     "wiki_title": "Kadaň",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kada%C5%88",
     "img": "img/30.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Petr Kinšt",
+    "img_url": "https://cs.wikipedia.org/wiki/Kadaň#/media/Soubor:Kadaň_2016-10-16.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 31,
@@ -462,7 +584,11 @@
     "wiki_title": "Karlova Studánka",
     "wiki_url": "https://cs.wikipedia.org/wiki/Karlova_Stud%C3%A1nka",
     "img": "img/31.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Bjalek Michal",
+    "img_url": "https://commons.wikimedia.org/wiki/File:Lázeňský_dům_(Karlova_Studánka),_Karlova_Studánka_10.JPG",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 32,
@@ -477,7 +603,11 @@
     "wiki_title": "Karlovy Vary",
     "wiki_url": "https://cs.wikipedia.org/wiki/Karlovy_Vary",
     "img": "img/32.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "VitVit",
+    "img_url": "https://cs.wikipedia.org/wiki/Karlovy_Vary#/media/Soubor:Karlovy_Vary_řeka_Teplá.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 33,
@@ -492,7 +622,11 @@
     "wiki_title": "Klášter Rosa coeli",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kl%C3%A1%C5%A1ter_Rosa_coeli",
     "img": "img/33.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 34,
@@ -507,7 +641,11 @@
     "wiki_title": "Klínovec",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kl%C3%ADnovec",
     "img": "img/34.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "SchiDD",
+    "img_url": "https://cs.wikipedia.org/wiki/Klínovec#/media/Soubor:Keilberg02.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 35,
@@ -522,7 +660,11 @@
     "wiki_title": "Kounovské kamenné řady",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kounovsk%C3%A9_kamenn%C3%A9_%C5%99ady",
     "img": "img/35.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 36,
@@ -537,7 +679,11 @@
     "wiki_title": "Králický Sněžník (hora)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kr%C3%A1lick%C3%BD_Sn%C4%9B%C5%BEn%C3%ADk_(hora)",
     "img": "img/36.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Tuten",
+    "img_url": "https://commons.wikimedia.org/wiki/File:Statue_of_elephant_on_the_top_of_mountain_Kralicky_Sneznik.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 37,
@@ -552,7 +698,11 @@
     "wiki_title": "Kutná Hora",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kutn%C3%A1_Hora",
     "img": "img/37.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Jerzy Strzelecki",
+    "img_url": "https://commons.wikimedia.org/wiki/File:KUTNA_HORA_(js)_17.jpg",
+    "img_license": "CC BY 3.0"
   },
   {
     "id": 38,
@@ -567,7 +717,11 @@
     "wiki_title": "Kvilda",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kvilda",
     "img": "img/38.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Dingoa",
+    "img_url": "https://cs.wikipedia.org/wiki/Kvilda#/media/Soubor:Kvilda.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 39,
@@ -582,7 +736,11 @@
     "wiki_title": "Luhačovice",
     "wiki_url": "https://cs.wikipedia.org/wiki/Luha%C4%8Dovice",
     "img": "img/39.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Vojtěch Dočkal",
+    "img_url": "https://cs.wikipedia.org/wiki/Luhačovice#/media/Soubor:Luhačovice_lážeňská_kolonáda_2015-08-21.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 40,
@@ -597,7 +755,11 @@
     "wiki_title": "Lysá hora (Moravskoslezské Beskydy)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Lys%C3%A1_hora_(Moravskoslezsk%C3%A9_Beskydy)",
     "img": "img/40.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Petr Štefek",
+    "img_url": "https://cs.wikipedia.org/wiki/Lysá_hora_(Moravskoslezské_Beskydy)#/media/Soubor:Lysa_hora_vrchol.jpg",
+    "img_license": "CC BY-SA 3.0 cz"
   },
   {
     "id": 41,
@@ -612,7 +774,11 @@
     "wiki_title": "Masarykova chata",
     "wiki_url": "https://cs.wikipedia.org/wiki/Masarykova_chata",
     "img": "img/41.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Jacek Halicki",
+    "img_url": "https://cs.wikipedia.org/wiki/Masarykova_chata#/media/Soubor:2014_Schronisko_Masarykova_Chata.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 42,
@@ -627,7 +793,11 @@
     "wiki_title": "Mikulov",
     "wiki_url": "https://cs.wikipedia.org/wiki/Mikulov",
     "img": "img/42.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 43,
@@ -642,7 +812,11 @@
     "wiki_title": "Milešovka",
     "wiki_url": "https://cs.wikipedia.org/wiki/Mile%C5%A1ovka",
     "img": "img/43.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Björn Ehrlich",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Milešovka#/media/File:Milleschauer.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 44,
@@ -657,7 +831,11 @@
     "wiki_title": "Nové Město na Moravě",
     "wiki_url": "https://cs.wikipedia.org/wiki/Nov%C3%A9_M%C4%9Bsto_na_Morav%C4%9B",
     "img": "img/44.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Maxx",
+    "img_url": "https://cs.wikipedia.org/wiki/Nové_Město_na_Moravě#/media/Soubor:Náměstí_(Nové_Město_na_Moravě).JPG",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 45,
@@ -672,7 +850,11 @@
     "wiki_title": "Olomouc",
     "wiki_url": "https://cs.wikipedia.org/wiki/Olomouc",
     "img": "img/45.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Dominik Tefert",
+    "img_url": "https://cs.wikipedia.org/wiki/Olomouc#/media/Soubor:Olomouc-Horní_náměstí.JPG",
+    "img_license": "Volné dílo"
   },
   {
     "id": 46,
@@ -687,7 +869,11 @@
     "wiki_title": "Panská skála",
     "wiki_url": "https://cs.wikipedia.org/wiki/Pansk%C3%A1_sk%C3%A1la",
     "img": "img/46.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Miloslav Rejha",
+    "img_url": "https://cs.wikipedia.org/wiki/Panská_skála#/media/Soubor:Panská_skála(6)_edit.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 47,
@@ -702,7 +888,11 @@
     "wiki_title": "Pec pod Sněžkou",
     "wiki_url": "https://cs.wikipedia.org/wiki/Pec_pod_Sn%C4%9B%C5%BEkou",
     "img": "img/47.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 48,
@@ -717,7 +907,11 @@
     "wiki_title": "Plechý",
     "wiki_url": "https://cs.wikipedia.org/wiki/Plech%C3%BD",
     "img": "img/48.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Jiří Komárek",
+    "img_url": "https://cs.wikipedia.org/wiki/Plechý#/media/Soubor:Plechý,_NP_Šumava.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 49,
@@ -732,7 +926,11 @@
     "wiki_title": "Plešivec (Krušné hory)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Ple%C5%A1ivec_(Kru%C5%A1n%C3%A9_hory)",
     "img": "img/49.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Hubert Kororo",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Plešivec_(Ore_Mountains)#/media/File:Plešivec_(Krušné_hory)_2023-11-11_02.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 50,
@@ -747,7 +945,11 @@
     "wiki_title": "Bazilika Nanebevzetí Panny Marie (Svatý Hostýn)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Bazilika_Nanebevzet%C3%AD_Panny_Marie_(Svat%C3%BD_Host%C3%BDn)",
     "img": "img/50.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Jiří Sedláček",
+    "img_url": "https://cs.wikipedia.org/wiki/Bazilika_Nanebevzetí_Panny_Marie_(Svatý_Hostýn)#/media/Soubor:Overview_of_Church_of_the_Assumption_of_the_Virgin_Mary_near_Chvalčov,_Kroměříž_District.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 51,
@@ -762,7 +964,11 @@
     "wiki_title": "Velehrad",
     "wiki_url": "https://cs.wikipedia.org/wiki/Velehrad",
     "img": "img/51.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 52,
@@ -777,7 +983,11 @@
     "wiki_title": "Macocha",
     "wiki_url": "https://cs.wikipedia.org/wiki/Macocha",
     "img": "img/52.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Lasy",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Macocha#/media/File:2023-03-26_Macocha_02.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 53,
@@ -792,7 +1002,11 @@
     "wiki_title": "Přečerpávací vodní elektrárna Dlouhé stráně",
     "wiki_url": "https://cs.wikipedia.org/wiki/P%C5%99e%C4%8Derp%C3%A1vac%C3%AD_vodn%C3%AD_elektr%C3%A1rna_Dlouh%C3%A9_str%C3%A1n%C4%9B",
     "img": "img/53.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Karel Beneš",
+    "img_url": "https://cs.wikipedia.org/wiki/Přečerpávací_vodní_elektrárna_Dlouhé_stráně#/media/Soubor:Dlouhe_strane_horni_nadrz.jpg",
+    "img_license": "CC BY 2.5"
   },
   {
     "id": 54,
@@ -807,7 +1021,11 @@
     "wiki_title": "Přimda (hrad)",
     "wiki_url": "https://cs.wikipedia.org/wiki/P%C5%99imda_(hrad)",
     "img": "img/54.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Petr Kinšt",
+    "img_url": "https://cs.wikipedia.org/wiki/Přimda_(hrad)#/media/Soubor:Přimda_-_nádvoří.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 55,
@@ -822,7 +1040,11 @@
     "wiki_title": "Pustevny",
     "wiki_url": "https://cs.wikipedia.org/wiki/Pustevny",
     "img": "img/55.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 56,
@@ -837,7 +1059,11 @@
     "wiki_title": "Radhošť",
     "wiki_url": "https://cs.wikipedia.org/wiki/Radho%C5%A1%C5%A5",
     "img": "img/56.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 57,
@@ -852,7 +1078,11 @@
     "wiki_title": "Boubín (rozhledna)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Boub%C3%ADn_(rozhledna)",
     "img": "img/57.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Takmocsekretovanej!",
+    "img_url": "https://cs.wikipedia.org/wiki/Boubín_(rozhledna)#/media/Soubor:Boubínská_rozhledna_-_11.7.2012.jpg",
+    "img_license": "CC0"
   },
   {
     "id": 58,
@@ -867,7 +1097,11 @@
     "wiki_title": "Bramberk",
     "wiki_url": "https://cs.wikipedia.org/wiki/Bramberk",
     "img": "img/58.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "MartinVeselka",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Bramberk#/media/File:Bramberk_-_rozhledna_(1).jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 59,
@@ -882,7 +1116,11 @@
     "wiki_title": "Rozhledna Fajtův kopec",
     "wiki_url": "https://cs.wikipedia.org/wiki/Rozhledna_Fajt%C5%AFv_kopec",
     "img": "img/59.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 60,
@@ -897,7 +1135,11 @@
     "wiki_title": "Haniperk",
     "wiki_url": "https://cs.wikipedia.org/wiki/Haniperk",
     "img": "img/60.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Czeva",
+    "img_url": "https://cs.wikipedia.org/wiki/Haniperk#/media/Soubor:Haniperk_02.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 61,
@@ -912,7 +1154,11 @@
     "wiki_title": "Karasín (rozhledna)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Karas%C3%ADn_(rozhledna)",
     "img": "img/61.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "RomanM82",
+    "img_url": "https://cs.wikipedia.org/wiki/Karasín_(rozhledna)#/media/Soubor:Karasín_rozhledna.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 62,
@@ -927,7 +1173,11 @@
     "wiki_title": "Rozhledna Krásno",
     "wiki_url": "https://cs.wikipedia.org/wiki/Rozhledna_Kr%C3%A1sno",
     "img": "img/62.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Lubor Ferenc",
+    "img_url": "https://cs.wikipedia.org/wiki/Rozhledna_Krásno#/media/Soubor:Krásenská_rozhledna_červenec_2019_(2).jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 63,
@@ -942,7 +1192,11 @@
     "wiki_title": "Osičina",
     "wiki_url": "https://cs.wikipedia.org/wiki/Osi%C4%8Dina",
     "img": "img/63.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Bronislav Valenta",
+    "img_url": "https://cs.wikipedia.org/wiki/Osičina#/media/Soubor:Rozhledna_Osičina_-_panoramio.jpg",
+    "img_license": "CC BY 3.0"
   },
   {
     "id": 64,
@@ -957,7 +1211,11 @@
     "wiki_title": "Tisovský vrch",
     "wiki_url": "https://cs.wikipedia.org/wiki/Tisovsk%C3%BD_vrch",
     "img": "img/64.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Roman Mifek",
+    "img_url": "https://cs.wikipedia.org/wiki/Tisovský_vrch#/media/Soubor:Tisová_(Nejdek)_-_rozhledna_Pajndl,_2025-07,_obr01.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 65,
@@ -972,7 +1230,11 @@
     "wiki_title": "Rubín (hradiště)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Rub%C3%ADn_(hradi%C5%A1t%C4%9B)",
     "img": "img/65.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Gortyna",
+    "img_url": "https://cs.wikipedia.org/wiki/Rubín_(hradiště)#/media/Soubor:Rubín_rozhledna.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 66,
@@ -987,7 +1249,11 @@
     "wiki_title": "Špičák (Šumava, 1202 m)",
     "wiki_url": "https://cs.wikipedia.org/wiki/%C5%A0pi%C4%8D%C3%A1k_(%C5%A0umava,_1202_m)",
     "img": "img/66.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Roman Mifek",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Rozhledna_Špičák_u_Železné_Rudy#/media/File:Železná_Ruda_-_rozhledna_Špičák,_2018-08,_obr01.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 67,
@@ -1002,7 +1268,11 @@
     "wiki_title": "Velký Javorník",
     "wiki_url": "https://cs.wikipedia.org/wiki/Velk%C3%BD_Javorn%C3%ADk",
     "img": "img/67.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Pudelek",
+    "img_url": "https://cs.wikipedia.org/wiki/Velký_Javorník#/media/Soubor:Rozhledna_Velký_Javorník.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 68,
@@ -1017,7 +1287,12 @@
     "wiki_title": "Velký Lopeník",
     "wiki_url": "https://cs.wikipedia.org/wiki/Velk%C3%BD_Lopen%C3%ADk",
     "img": "img/68.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Radek Linner",
+    "img_url": "https://cs.wikipedia.org/wiki/Velký_Lopeník#/media/Soubor:Velky_Lopenik_rozhledna_01.jpg",
+    "img_license": "CC BY-SA 3.0",
+    "img_cache_bust": 2
   },
   {
     "id": 69,
@@ -1032,7 +1307,11 @@
     "wiki_title": "Rožnov pod Radhoštěm",
     "wiki_url": "https://cs.wikipedia.org/wiki/Ro%C5%BEnov_pod_Radho%C5%A1t%C4%9Bm",
     "img": "img/69.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Harold",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Views_of_Rožnov_pod_Radhoštěm#/media/File:Rožnov_pod_Radhoštěm,_Jurkovičova_rozhledna_(2016-07-04;_04).jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 70,
@@ -1047,7 +1326,11 @@
     "wiki_title": "Svět (rybník)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Sv%C4%9Bt_(rybn%C3%ADk)",
     "img": "img/70.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Pavel Veselý",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Svět_(pond)#/media/File:Pond_Svet_Panorama.jpg",
+    "img_license": "Volné dílo"
   },
   {
     "id": 71,
@@ -1062,7 +1345,11 @@
     "wiki_title": "Vodní nádrž Slapy",
     "wiki_url": "https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Slapy",
     "img": "img/71.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "ŠJů",
+    "img_url": "https://cs.wikipedia.org/wiki/Vodní_nádrž_Slapy#/media/Soubor:Slapská_přehrada,_zdola_(01).jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 72,
@@ -1077,7 +1364,11 @@
     "wiki_title": "Smrk (Moravskoslezské Beskydy)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Smrk_(Moravskoslezsk%C3%A9_Beskydy)",
     "img": "img/72.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 73,
@@ -1092,7 +1383,11 @@
     "wiki_title": "Holubník (Jizerské hory)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Holubn%C3%ADk_(Jizersk%C3%A9_hory)",
     "img": "img/73.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Maoman",
+    "img_url": "https://cs.wikipedia.org/wiki/Holubník_(Jizerské_hory)#/media/Soubor:Ptačí_kupy_z_Holubníku.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 74,
@@ -1107,7 +1402,11 @@
     "wiki_title": "Sněžka",
     "wiki_url": "https://cs.wikipedia.org/wiki/Sn%C4%9B%C5%BEka",
     "img": "img/74.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "marek7400",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Sněžka#/media/File:Karpacz_-_Śnieżka_17_-_panoramio.jpg",
+    "img_license": "CC BY 3.0"
   },
   {
     "id": 75,
@@ -1122,7 +1421,11 @@
     "wiki_title": "Hluboká nad Vltavou (zámek)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Hlubok%C3%A1_nad_Vltavou_(z%C3%A1mek)",
     "img": "img/75.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 76,
@@ -1137,7 +1440,11 @@
     "wiki_title": "Kynžvart",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kyn%C5%BEvart",
     "img": "img/76.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Vlach Pavel",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Kynžvart_Chateau_-_Cour_d%27Honneur#/media/File:Zámek_Kynžvart_(6).jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 77,
@@ -1152,7 +1459,12 @@
     "wiki_title": "Špindlerův mlýn",
     "wiki_url": "https://cs.wikipedia.org/wiki/%C5%A0pindler%C5%AFv_ml%C3%BDn",
     "img": "img/77.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Ralf Roletschek",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Špindlerův_mlýn#/media/File:13-04-01-Spindlerův_Mlýn_v_noci_(RalfR)-17.jpg",
+    "img_license": "FAL",
+    "img_cache_bust": 2
   },
   {
     "id": 78,
@@ -1167,7 +1479,11 @@
     "wiki_title": "Štramberk",
     "wiki_url": "https://cs.wikipedia.org/wiki/%C5%A0tramberk",
     "img": "img/78.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "David Paloch",
+    "img_url": "https://cs.wikipedia.org/wiki/Štramberk#/media/Soubor:Štramberk_(CZE)_-_general_view_of_the_town.jpg",
+    "img_license": "CC BY-SA 2.5"
   },
   {
     "id": 79,
@@ -1182,7 +1498,11 @@
     "wiki_title": "Tanečnice (Moravskoslezské Beskydy)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Tane%C4%8Dnice_(Moravskoslezsk%C3%A9_Beskydy)",
     "img": "img/79.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Maoman",
+    "img_url": "https://cs.wikipedia.org/wiki/Tanečnice_(Moravskoslezské_Beskydy)#/media/Soubor:Tanečnice.jpg",
+    "img_license": "Volné dílo"
   },
   {
     "id": 80,
@@ -1197,7 +1517,11 @@
     "wiki_title": "Telč",
     "wiki_url": "https://cs.wikipedia.org/wiki/Tel%C4%8D",
     "img": "img/80.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Herbert Frank",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Night_in_Telč#/media/File:Telc_(38562218306).jpg",
+    "img_license": "CC BY 2.0"
   },
   {
     "id": 81,
@@ -1212,7 +1536,11 @@
     "wiki_title": "Tiské stěny",
     "wiki_url": "https://cs.wikipedia.org/wiki/Tisk%C3%A9_st%C4%9Bny",
     "img": "img/81.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Palickap",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Tiské_stěny#/media/File:PP_Tiské_stěny,_Malé_Tiské_stěny_(16).jpg",
+    "img_license": "CC BY 4.0"
   },
   {
     "id": 82,
@@ -1227,7 +1555,11 @@
     "wiki_title": "Velká Deštná",
     "wiki_url": "https://cs.wikipedia.org/wiki/Velk%C3%A1_De%C5%A1tn%C3%A1",
     "img": "img/82.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Olaf1541",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Velká_Deštná#/media/File:Velka_destna_001.jpg",
+    "img_license": "CC BY 2.5"
   },
   {
     "id": 83,
@@ -1242,7 +1574,11 @@
     "wiki_title": "Velká Javořina",
     "wiki_url": "https://cs.wikipedia.org/wiki/Velk%C3%A1_Javo%C5%99ina",
     "img": "img/83.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 84,
@@ -1257,7 +1593,11 @@
     "wiki_title": "Velký Špičák (Krušné hory)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Velk%C3%BD_%C5%A0pi%C4%8D%C3%A1k_(Kru%C5%A1n%C3%A9_hory)",
     "img": "img/84.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "SehLax",
+    "img_url": "https://cs.wikipedia.org/wiki/Velký_Špičák_(Krušné_hory)#/media/Soubor:Velky_spicak_gipfelkreuz.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 85,
@@ -1272,7 +1612,11 @@
     "wiki_title": "Vimperk",
     "wiki_url": "https://cs.wikipedia.org/wiki/Vimperk",
     "img": "img/85.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "SchiDD",
+    "img_url": "https://cs.wikipedia.org/wiki/Vimperk#/media/Soubor:Vimperk-Markt-1.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 86,
@@ -1287,7 +1631,11 @@
     "wiki_title": "Vítkův kámen",
     "wiki_url": "https://cs.wikipedia.org/wiki/V%C3%ADtk%C5%AFv_k%C3%A1men",
     "img": "img/86.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Petr Kinšt",
+    "img_url": "https://cs.wikipedia.org/wiki/Vítkův_kámen#/media/Soubor:Vítkův_kámen_2015-08-04.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 87,
@@ -1302,7 +1650,11 @@
     "wiki_title": "Vodní nádrž Hracholusky",
     "wiki_url": "https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Hracholusky",
     "img": "img/87.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Parkis",
+    "img_url": "https://cs.wikipedia.org/wiki/Vodní_nádrž_Hracholusky#/media/Soubor:Pnovany_bridge.jpg",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 88,
@@ -1317,7 +1669,11 @@
     "wiki_title": "Vodní nádrž Les Království",
     "wiki_url": "https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Les_Kr%C3%A1lovstv%C3%AD",
     "img": "img/88.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 89,
@@ -1332,7 +1688,11 @@
     "wiki_title": "Jizera (hora)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Jizera_(hora)",
     "img": "img/89.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Prazak",
+    "img_url": "https://cs.wikipedia.org/wiki/Jizera_(hora)#/media/Soubor:Jizera_vrchol.jpg",
+    "img_license": "CC BY 2.5"
   },
   {
     "id": 90,
@@ -1347,7 +1707,11 @@
     "wiki_title": "Pancíř (Šumava)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Panc%C3%AD%C5%99_(%C5%A0umava)",
     "img": "img/90.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Magdalena Vašková - https://aktivniholka.cz",
+    "img_url": "https://cs.wikipedia.org/wiki/Pancíř_(Šumava)#/media/Soubor:Otevřené_dveře_Pancíř_Šumava.jpg",
+    "img_license": "CC BY 3.0"
   },
   {
     "id": 91,
@@ -1362,7 +1726,11 @@
     "wiki_title": "Vysílač Černá hora",
     "wiki_url": "https://cs.wikipedia.org/wiki/Vys%C3%ADla%C4%8D_%C4%8Cern%C3%A1_hora",
     "img": "img/91.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Vukin",
+    "img_url": "https://cs.wikipedia.org/wiki/Vysílač_Černá_hora#/media/Soubor:Vysílač_Černá_hora.png",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 92,
@@ -1377,7 +1745,11 @@
     "wiki_title": "Ještěd (hotel a vysílač)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Je%C5%A1t%C4%9Bd_(hotel_a_vys%C3%ADla%C4%8D)",
     "img": "img/92.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "O. Mejsnar",
+    "img_url": "https://cs.wikipedia.org/wiki/Ještěd_(hotel_a_vysílač)#/media/Soubor:Jested_002.JPG",
+    "img_license": "CC BY-SA 3.0"
   },
   {
     "id": 93,
@@ -1392,7 +1764,11 @@
     "wiki_title": "Rozhledna a televizní vysílač Praděd",
     "wiki_url": "https://cs.wikipedia.org/wiki/Rozhledna_a_televizn%C3%AD_vys%C3%ADla%C4%8D_Prad%C4%9Bd",
     "img": "img/93.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 94,
@@ -1407,7 +1783,11 @@
     "wiki_title": "Hradec nad Moravicí (zámek)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Hradec_nad_Moravic%C3%AD_(z%C3%A1mek)",
     "img": "img/94.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Kankovaa",
+    "img_url": "https://cs.wikipedia.org/wiki/Hradec_nad_Moravicí_(zámek)#/media/Soubor:Hradec4_396388-1382.jpg",
+    "img_license": "CC BY-SA 4.0"
   },
   {
     "id": 95,
@@ -1422,7 +1802,11 @@
     "wiki_title": "Kostel svatého Jana Nepomuckého (Žďár nad Sázavou)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Jana_Nepomuck%C3%A9ho_(%C5%BD%C4%8F%C3%A1r_nad_S%C3%A1zavou)",
     "img": "img/95.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 96,
@@ -1437,7 +1821,11 @@
     "wiki_title": "Dívčí kámen",
     "wiki_url": "https://cs.wikipedia.org/wiki/D%C3%ADv%C4%8D%C3%AD_k%C3%A1men",
     "img": "img/96.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Svickova",
+    "img_url": "https://cs.wikipedia.org/wiki/Dívčí_kámen#/media/Soubor:Divci_Kamen08.JPG",
+    "img_license": "Volné dílo"
   },
   {
     "id": 97,
@@ -1452,7 +1840,11 @@
     "wiki_title": "Děvičky",
     "wiki_url": "https://cs.wikipedia.org/wiki/D%C4%9Bvi%C4%8Dky",
     "img": "img/97.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 98,
@@ -1467,7 +1859,11 @@
     "wiki_title": "Melechov (tvrz)",
     "wiki_url": "https://cs.wikipedia.org/wiki/Melechov_(tvrz)",
     "img": "img/98.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Shimmi",
+    "img_url": "https://cs.wikipedia.org/wiki/Melechov_(tvrz)#/media/Soubor:Tvrz_02.jpg",
+    "img_license": "Volné dílo"
   },
   {
     "id": 99,
@@ -1482,7 +1878,11 @@
     "wiki_title": "Zvonička Pustevny",
     "wiki_url": "https://cs.wikipedia.org/wiki/Zvoni%C4%8Dka_Pustevny",
     "img": "img/99.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": true,
+    "img_author": null,
+    "img_url": null,
+    "img_license": null
   },
   {
     "id": 100,
@@ -1497,6 +1897,10 @@
     "wiki_title": "Železná Ruda",
     "wiki_url": "https://cs.wikipedia.org/wiki/%C5%BDelezn%C3%A1_Ruda",
     "img": "img/100.webp",
-    "has_image": true
+    "has_image": true,
+    "own_work": false,
+    "img_author": "Aisano",
+    "img_url": "https://commons.wikimedia.org/wiki/Category:Winter_in_Železná_Ruda#/media/File:Železná_Ruda,_Klatovská_1.jpeg",
+    "img_license": "CC BY-SA 4.0"
   }
 ]
