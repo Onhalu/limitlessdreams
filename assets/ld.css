@@ -157,9 +157,33 @@ body.menu-open { overflow: hidden; }
   object-fit: contain;
   object-position: center;
 }
-/* Locardo mark is portrait after the transparent margins were evened out.
-   Keep it centered in the shared frame and large enough to match siblings. */
-#projekty .project-logo-frame img[src="/logo-locardo.png"] {
+/* Web games: medium cards between full-width project banners and product tiles. */
+#webove-hry .game-logo-frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 220px);
+  max-width: 100%;
+  aspect-ratio: 960 / 557;
+  margin: 0 auto 0.75rem;
+}
+@media (min-width: 768px) {
+  #webove-hry .game-logo-frame {
+    width: 15.5rem;
+  }
+}
+#webove-hry .game-logo-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+  object-position: center;
+}
+/* Locardo mark is portrait; keep it centered and large enough in the game frame. */
+#webove-hry .game-logo-frame img[src="/logo-locardo.png"] {
   inset: auto;
   top: 50%;
   left: 50%;
@@ -167,8 +191,8 @@ body.menu-open { overflow: hidden; }
   height: 116%;
   transform: translate(-50%, -50%);
 }
-/* IXO wordmark is wide; keep it inside the shared frame without stretching. */
-#projekty .project-logo-frame img[src="/ixo/assets/ixo-logo.png"] {
+/* IXO wordmark is wide; keep it inside the game frame without stretching. */
+#webove-hry .game-logo-frame img[src="/ixo/assets/ixo-logo.png"] {
   inset: 12% 6%;
   width: auto;
   height: auto;
