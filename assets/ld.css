@@ -470,6 +470,14 @@ body.menu-open { overflow: hidden; }
   font-weight: 600;
   color: #35483C;
 }
+button.blog-pill {
+  cursor: pointer;
+}
+.blog-pill[aria-pressed="true"] {
+  background: #35483C;
+  border-color: #35483C;
+  color: #fff;
+}
 .blog-grid {
   display: grid;
   gap: 1.25rem;
@@ -525,6 +533,12 @@ body.menu-open { overflow: hidden; }
   font-weight: 700;
   line-height: 1.3;
 }
+.blog-prose h4 {
+  margin-top: 1.4rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
 .blog-prose p,
 .blog-prose li { color: #4d5c52; }
 .blog-prose a {
@@ -544,6 +558,50 @@ body.menu-open { overflow: hidden; }
   color: #756653;
   font-style: italic;
 }
+.blog-prose img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+.blog-prose hr {
+  border: 0;
+  border-top: 1px solid #D8CDB8;
+}
+.blog-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: #F3EFE5;
+  border-radius: 0.35rem;
+  padding: 0.1rem 0.35rem;
+}
+.blog-prose pre {
+  overflow-x: auto;
+  border-radius: 1rem;
+  background: #F3EFE5;
+  padding: 1rem 1.15rem;
+}
+.blog-prose pre code {
+  background: transparent;
+  padding: 0;
+}
+.blog-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.blog-prose th,
+.blog-prose td {
+  border: 1px solid #D8CDB8;
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+.blog-prose th {
+  background: #F3EFE5;
+  font-weight: 700;
+}
+.blog-prose del { color: #756653; }
 .blog-meta {
   display: flex;
   flex-wrap: wrap;
