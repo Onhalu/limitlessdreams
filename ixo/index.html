@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>IXO – karetní hra</title>
+  <meta name="description" content="IXO – minimalistická karetní hra s osmičkovými součiny. Hraj proti 1 až 3 počítačovým protihráčům." />
+  <link rel="canonical" href="https://www.limitlessdreams.cz/ixo/" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main id="app">
+    <!-- Úvodní obrazovka -->
+    <section id="screen-start" class="screen start">
+      <img class="start-logo" src="./assets/ixo-logo.png" alt="IXO" width="433" height="172" />
+      <p class="start-lead">Karetní hra pro jednoho hráče proti počítači. Vykládej karty proti primu, sbírej znaky I, X a O a skládej barevné sekvence.</p>
+      <div class="start-choice">
+        <span class="label" id="bots-label">Počet protihráčů</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="bots-label">
+          <button type="button" role="radio" aria-checked="true" class="seg active" data-bots="1">1 bot</button>
+          <button type="button" role="radio" aria-checked="false" class="seg" data-bots="2">2 boti</button>
+          <button type="button" role="radio" aria-checked="false" class="seg" data-bots="3">3 boti</button>
+        </div>
+      </div>
+      <div class="start-actions">
+        <button type="button" class="btn primary" id="btn-play">Hrát</button>
+        <button type="button" class="btn" id="btn-rules">Pravidla</button>
+      </div>
+    </section>
+
+    <!-- Herní stůl -->
+    <section id="screen-game" class="screen game" hidden>
+      <header class="topbar">
+        <button type="button" class="link-btn" id="btn-menu" title="Zpět na úvod">← Úvod</button>
+        <div class="topbar-center">
+          <img src="./assets/ixo-logo.png" alt="IXO" class="topbar-logo" />
+          <span id="round-label" class="muted"></span>
+        </div>
+        <button type="button" class="link-btn" id="btn-rules-game">Pravidla</button>
+      </header>
+
+      <div id="opponents" class="opponents"></div>
+
+      <div class="table">
+        <div class="pile">
+          <div class="card back" id="deck-card">
+            <img src="./assets/card-back.webp" alt="Dobírací balíček" />
+            <span class="deck-count" id="deck-count">0</span>
+          </div>
+          <span class="pile-label">Dobírací balíček</span>
+        </div>
+        <div class="pile prim-pile">
+          <div class="card" id="prim-card"></div>
+          <span class="pile-label">Prim</span>
+        </div>
+        <div class="played" id="played" aria-live="polite"></div>
+      </div>
+
+      <div class="status" id="status" aria-live="polite"></div>
+
+      <div class="me">
+        <div class="me-head">
+          <span class="me-name">Ty</span>
+          <span class="chip" id="me-score">0 b.</span>
+          <span class="muted" id="me-bank-label">Bank</span>
+        </div>
+        <div class="bank me-bank" id="me-bank"></div>
+        <div class="hand" id="hand"></div>
+        <div class="hint" id="hint"></div>
+        <div class="actions" id="actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pravidla -->
+  <div class="modal-backdrop" id="rules-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="rules-title">
+      <div class="modal-head">
+        <h2 id="rules-title">Pravidla hry IXO</h2>
+        <button type="button" class="icon-btn" id="rules-close" aria-label="Zavřít pravidla">×</button>
+      </div>
+      <div class="modal-body">
+        <h3>Balíček</h3>
+        <p>64 karet: 8 barev (Země, Oheň, Nebe, Jezero, Hora, Hrom, Voda, Vítr) po 8 hodnotách. Hodnoty se počítají v osmičkové soustavě: <b>I</b> = 1, <b>2</b> = 2, <b>3</b> = 3, <b>X</b> = 4, <b>5</b> = 5, <b>6</b> = 6, <b>7</b> = 7, <b>O</b> = 8.</p>
+
+        <h3>Příprava</h3>
+        <p>Hraješ proti 1 až 3 počítačovým protihráčům. Každý dostane 5 karet do ruky, zbytek tvoří dobírací balíček. Každý hráč má vlastní bank – získané karty leží viditelně lícem nahoru. V prvním kole začíná náhodný hráč, v dalších kolech vítěz předchozího kola.</p>
+
+        <h3>Průběh kola</h3>
+        <ol>
+          <li><b>Odkrytí primu:</b> vrchní karta dobíracího balíčku se otočí doprostřed stolu jako prim.</li>
+          <li><b>Výměna (volitelná):</b> po směru od začínajícího hráče může každý, kdo má aspoň jednu kartu v banku, jednou za kolo vzít 1 kartu ze svého banku do ruky a 1 jinou kartu z ruky vložit lícem dolů dospod dobíracího balíčku.</li>
+          <li><b>Současné vyložení:</b> všichni tajně vyberou 1 kartu z ruky a pak se všechny karty otočí najednou.</li>
+          <li><b>Vyhodnocení:</b> vítěz bere prim i všechny vyložené karty do svého banku. Potom si hráči od vítěze po směru hodinových ručiček doberou zpět do 5 karet.</li>
+        </ol>
+
+        <h3>Kdo vyhraje kolo</h3>
+        <p>Hodnota primu se vynásobí hodnotou vyložené karty a součin se zapíše v osmičkové soustavě. Rozhoduje jeho poslední číslice:</p>
+        <ul>
+          <li><b>Speciální součin</b> – poslední číslice je 1 (I), 0 (O) nebo 4 (X). Síla znaků: I &lt; O &lt; X.</li>
+          <li><b>Číselný součin</b> – poslední číslice je 2, 3, 5, 6 nebo 7.</li>
+        </ul>
+        <p>Pořadí síly od nejsilnější:</p>
+        <ol>
+          <li>Speciální součin v barvě primu – I &lt; O &lt; X, při stejném znaku vyšší součin.</li>
+          <li>Speciální součin mimo barvu primu – I &lt; O &lt; X, při stejném znaku vyšší součin.</li>
+          <li>Číselný součin v barvě primu – vyšší součin.</li>
+          <li>Číselný součin mimo barvu primu – vyšší součin.</li>
+        </ol>
+
+        <h3>Osmičková nápověda</h3>
+        <p>Tabulka ukazuje poslední číslici osmičkového součinu pro každou dvojici hodnot. Tučně jsou speciální součiny (I, O, X).</p>
+        <div class="table-scroll" id="octal-table"></div>
+        <p class="muted">Příklad: prim X (4) a karta 6 dají 4 × 6 = 24 = 30₈, poslední číslice 0, tedy O – speciální součin.</p>
+
+        <h3>Remíza v kole</h3>
+        <p>Při shodě následuje rozstřel: jen remizující hráči tajně vyloží další kartu ke stejnému primu a vítěz bere celý bank kola. Pokud remizující už nemají karty v ruce, rozdělí si karty po jedné střídavě od začínajícího hráče a zbytek jde dospod dobíracího balíčku.</p>
+
+        <h3>Konec hry a bodování</h3>
+        <p>Hra končí po kole, kdy v dobíracím balíčku nezbývá karta na nový prim. Karty v ruce se nebodují, počítá se jen bank.</p>
+        <ul>
+          <li>Číselné karty (2, 3, 5, 6, 7) mají 0 bodů.</li>
+          <li><b>Barevná sekvence IXO</b> (I + X + O v jedné barvě): 6 bodů, každá další kompletní sekvence přidá bonus 2 body (1 sekvence = 6, 2 = 14, 3 = 22 bodů).</li>
+          <li><b>Sada stejného znaku</b> (napříč barvami): 1 kus = 1 bod, 2 kusy = 2 body, 3 kusy = 4 body, 4 kusy = 6 bodů a každý další o 2 body více.</li>
+          <li>Každá znaková karta se započítá nejvýše do jedné skupiny a body se počítají v nejvýhodnějším rozdělení.</li>
+        </ul>
+        <p>Při shodě bodů rozhodne více kompletních barevných sekvencí IXO, potom více karet v banku. Jinak je výhra sdílená.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Konec hry -->
+  <div class="modal-backdrop" id="result-modal" hidden>
+    <div class="modal wide" role="dialog" aria-modal="true" aria-labelledby="result-title">
+      <div class="modal-head">
+        <h2 id="result-title">Konec hry</h2>
+      </div>
+      <div class="modal-body" id="result-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn primary" id="btn-again">Hrát znovu</button>
+        <button type="button" class="btn" id="btn-result-menu">Úvod</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
