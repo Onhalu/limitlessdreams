@@ -1461,10 +1461,8 @@
     "img": "img/77.webp",
     "has_image": true,
     "own_work": false,
-    "img_author": "Ralf Roletschek",
-    "img_url": "https://commons.wikimedia.org/wiki/Category:Špindlerův_mlýn#/media/File:13-04-01-Spindlerův_Mlýn_v_noci_(RalfR)-17.jpg",
-    "img_license": "FAL",
-    "img_cache_bust": 2
+    "img_cache_bust": 3,
+    "img_source_text": "Zdroj: vlastní fotografie © Ondřej Haluza"
   },
   {
     "id": 78,
