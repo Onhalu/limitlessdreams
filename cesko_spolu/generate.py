@@ -76,7 +76,10 @@ def render_card(card: dict) -> str:
         )
 
     source_span = ""
-    if card.get("own_work") is False:
+    if card.get("img_source_text"):
+        # Plain-text credit without a link (e.g. the owner's own photo).
+        source_span = f'<span class="card-source">{escape(card["img_source_text"])}</span>'
+    elif card.get("own_work") is False:
         author = card.get("img_author")
         license_name = card.get("img_license")
         img_url = card.get("img_url")
