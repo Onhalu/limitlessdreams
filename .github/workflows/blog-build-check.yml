@@ -1,0 +1,29 @@
+name: Blog build check
+
+on:
+  pull_request:
+    paths:
+      - 'blog/**'
+      - 'scripts/**'
+      - 'sitemap.xml'
+      - '.github/workflows/blog-build-check.yml'
+      - '.github/workflows/deploy-wedos.yml'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run blog build tests
+        run: node scripts/test-blog-build.mjs
+
+      - name: Build blog
+        run: node scripts/build-blog.mjs
+
+      - name: Validate sitemap.xml
+        run: python3 -c 'import xml.etree.ElementTree as ET; ET.parse("sitemap.xml")'
