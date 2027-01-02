@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <title>Hotovo, e-mail je potvrzený | Limitless Dreams</title>
+  <meta name="description" content="Tvůj e-mail je potvrzený. Další instrukce ti právě posíláme e-mailem." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://www.limitlessdreams.cz/dekuji/" />
+  <link rel="stylesheet" href="/assets/cookieconsent.css?v=consent1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/assets/ld-theme.js?v=20261008"></script>
+  <link rel="stylesheet" href="/assets/ld.css?v=consent1" />
+</head>
+
+<body class="bg-sand-50 text-[#35483C] antialiased font-sans">
+
+  <header class="sticky top-0 z-40 border-b border-sand-200/80 bg-white/90 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-6 h-14 sm:h-16 flex items-center justify-between gap-3">
+      <a href="/" class="min-w-0 truncate text-sm font-semibold tracking-tight text-[#35483C] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40 sm:text-base">Limitless Dreams</a>
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-sand-700" aria-label="Hlavní navigace">
+        <a href="/#projekty" class="rounded-sm hover:text-[#35483C] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Projekty</a>
+        <a href="/#produkty" class="rounded-sm hover:text-[#35483C] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Produkty</a>
+        <a href="/#o-nas" class="rounded-sm hover:text-[#35483C] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">O nás</a>
+        <a href="/#kontakt" class="inline-flex items-center rounded-full bg-[#35483C] px-4 py-2 text-white hover:opacity-90 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Kontakt</a>
+      </nav>
+      <button type="button" id="menu-toggle" class="md:hidden inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-sand-200 bg-white text-[#35483C] hover:border-sage transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Otevřít menu">
+        <svg id="icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-backdrop" class="fixed inset-0 z-40 bg-[#35483C]/40 md:hidden" data-open="false" hidden></div>
+  <aside id="mobile-drawer" class="fixed inset-y-0 right-0 z-50 flex w-[min(100%,20rem)] flex-col bg-white shadow-card-hover md:hidden" data-open="false" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title" hidden>
+    <div class="flex h-14 shrink-0 items-center justify-between border-b border-sand-200 px-4">
+      <p id="mobile-menu-title" class="font-semibold text-[#35483C]">Menu</p>
+      <button type="button" id="menu-close" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-sand-200 text-[#35483C] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40" aria-label="Zavřít menu">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="flex-1 overflow-y-auto overscroll-contain px-4 py-4" aria-label="Mobilní navigace">
+      <ul class="space-y-1">
+        <li><a href="/#projekty" class="mobile-nav-link flex min-h-11 items-center rounded-2xl px-4 text-base font-medium text-[#35483C] hover:bg-sand-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Projekty</a></li>
+        <li><a href="/#produkty" class="mobile-nav-link flex min-h-11 items-center rounded-2xl px-4 text-base font-medium text-[#35483C] hover:bg-sand-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Produkty</a></li>
+        <li><a href="/#o-nas" class="mobile-nav-link flex min-h-11 items-center rounded-2xl px-4 text-base font-medium text-[#35483C] hover:bg-sand-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">O nás</a></li>
+        <li><a href="/#kontakt" class="mobile-nav-link mt-2 flex min-h-11 items-center justify-center rounded-full bg-[#35483C] px-4 text-base font-semibold text-white hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40 focus-visible:ring-offset-2">Kontakt</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="bg-sand-50" aria-labelledby="thanks-title">
+      <div class="max-w-6xl mx-auto px-6 pb-20 pt-12 md:pb-28 md:pt-20">
+        <h1 id="thanks-title" class="mb-5 max-w-3xl text-4xl font-extrabold tracking-tight leading-[1.05] sm:text-5xl">Hotovo, e-mail je potvrzený</h1>
+        <p class="max-w-3xl text-lg leading-relaxed text-sand-500 md:text-xl">Díky, že ses přihlásil(a). Další instrukce ti právě posíláme e-mailem. Kdyby do pár minut nedorazil, mrkni do složky Hromadné nebo Spam.</p>
+        <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+          <a href="https://www.vyslapni.cz/" class="inline-flex min-h-11 w-full shrink-0 items-center justify-center rounded-full bg-[#35483C] px-7 py-3.5 text-base font-semibold text-white transition hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40 sm:w-auto">Vybrat si výlet na Vyšlápni.cz</a>
+          <a href="https://locardo.limitlessdreams.cz/" class="inline-flex min-h-11 items-center justify-center text-center font-semibold text-[#35483C] underline decoration-sand-200 underline-offset-2 hover:decoration-sand-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40 sm:justify-start">Zahrát si Locardo</a>
+        </div>
+
+        <aside class="mt-14 max-w-3xl rounded-2xl border border-sand-200 bg-white p-6 md:mt-16 md:p-8" aria-labelledby="vyslapni-title">
+          <a href="https://www.vyslapni.cz/" class="inline-block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">
+            <img src="https://vyslapni.cz/wp-content/uploads/2025/03/logo.svg" alt="Vyšlápni.cz" class="h-16 w-auto" height="64" loading="lazy" />
+          </a>
+          <h2 id="vyslapni-title" class="mt-5 text-xl font-bold tracking-tight">Turistické výzvy s medailí</h2>
+          <p class="mt-2 text-base leading-relaxed text-sand-500">Na Vyšlápni.cz si vybereš výzvu, projdeš místa podle instrukcí a u každého se vyfotíš. Za dokončení dostaneš originální medaili. Výzvy jsou pro rodiny, jednotlivce i zkušené turisty, pěšky, na kole i během.</p>
+          <a href="https://www.vyslapni.cz/" class="mt-4 inline-flex min-h-11 items-center font-semibold text-[#35483C] underline decoration-sand-200 underline-offset-2 hover:decoration-sand-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Zjistit víc o projektu</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-sand-200 bg-white">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-sm text-sand-500">
+      <span>© 2026 Limitless Dreams</span>
+      <span class="flex flex-col gap-2 sm:items-end">
+        <span class="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:justify-end sm:gap-x-4 sm:gap-y-1">
+          <a href="/ochrana-osobnich-udaju/" class="font-semibold text-[#35483C] underline underline-offset-4 hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Ochrana osobních údajů</a>
+          <a href="/obchodni-podminky/" class="font-semibold text-[#35483C] underline underline-offset-4 hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Obchodní podmínky</a>
+          <a href="/cookies/" data-cc="show-preferencesModal" class="font-semibold text-[#35483C] underline underline-offset-4 hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">Nastavení cookies</a>
+        </span>
+        <span>IČO 22512195 · <a href="mailto:ahoj@limitlessdreams.cz" class="hover:text-[#35483C] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#35483C]/40">ahoj@limitlessdreams.cz</a></span>
+      </span>
+    </div>
+  </footer>
+
+  <script src="/assets/cookieconsent.umd.js?v=consent1"></script>
+  <script src="/assets/ld-consent.js?v=consent2"></script>
+  <script src="/assets/ld-header.js?v=20261008"></script>
+</body>
+</html>
